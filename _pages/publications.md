@@ -7,7 +7,9 @@ author_profile: true
 
 ## 2021
 
-+ Petar Jovanovic, Sergi Nadal, Oscar Romero, Alberto Abelló, Besim Bilalli: <a href="https://doi.org/10.1007/s10796-020-10001-y" target="_blank">Quarry: A User-centered Big Data Integration Platform. Inf. Syst. Frontiers 23(1): 9-33
++ Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis: <a href="https://doi.org/10.1109/TKDE.2021.3077044" target="_blank">Graph-driven Federated Data Management</a>. IEEE Transactions on Knowledge and Data Engineering (Early Access)
+
++ Petar Jovanovic, Sergi Nadal, Oscar Romero, Alberto Abelló, Besim Bilalli: <a href="https://doi.org/10.1007/s10796-020-10001-y" target="_blank">Quarry: A User-centered Big Data Integration Platform</a>. Inf. Syst. Frontiers 23(1): 9-33
 
 + Javier Flores, Sergi Nadal, Oscar Romero : <a href="https://edbt2021proceedings.github.io/docs/p61.pdf" taget="_blank">Towards Scalable Data Discovery</a>. EDBT 2021: 433-438
 
