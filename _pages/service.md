@@ -7,11 +7,21 @@ author_profile: true
 
 ## Program commitee membership
 
++ 25th International Conference on Big Data Analytics and Knowledge Discovery (<a href="https://www.dexa.org/dawak2023" target="_blank">DaWaK 2023</a>)
+
++ 27th European Conference on Advances in Databases and Information Systems (<a href="https://www.essi.upc.edu/dtim/ADBIS2023/" target="_blank">ADBIS 2023</a>)
+
++ 2nd International Workshop on Data Platform Design, Management, and Optimization (<a href="https://big.csr.unibo.it/dataplat2023/" target="_blank">DATAPLAT</a>)
+ 
++ 6th Workshop on Real-time Stream Analytics, Stream Mining, CER/CEP \& Stream Data Management in Big Data  
+
 + 22nd International Conference on Big Data Analytics and Knowledge Discovery (<a href="http://www.dexa.org/dawak2020" target="_blank">DaWaK 2020</a>)
 
 + 22nd International Workshop On Design, Optimization, Languages and Analytical Processing of Big Data (<a href="http://www.essi.upc.edu/dtim/DOLAP/" target="_blank">DOLAP 2020</a>)
     
 ## External reviewer
+
++ 39th IEEE International Conference on Data Engineering (<a href="https://icde2023.ics.uci.edu/ target="_blank">ICDE 2023</a>)
 
 + 25th International Conference onDatabase Systems for Advanced Applications (<a href="http://db.pknu.ac.kr/dasfaa2020/" target="_blank">DASFAA 2020</a>)
 

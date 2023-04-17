@@ -5,9 +5,33 @@ permalink: /publications/
 author_profile: true
 --- 
 
-## 2021
+## 2023
 
-+ Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis: <a href="https://doi.org/10.1109/TKDE.2021.3077044" target="_blank">Graph-driven Federated Data Management</a>. IEEE Transactions on Knowledge and Data Engineering (Early Access)
++ Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis: <a href="https://doi.org/10.1109/TKDE.2021.3077044" target="_blank">Graph-driven Federated Data Management</a>. IEEE Trans. Knowl. Data Eng. 35(1): 509-520
+
++ Xavier Oriol, Ernest Teniente, Marc Maynou, Sergi Nadal: <a href="https://doi.org/10.1016/j.future.2023.02.020" target="_blank">Generating Valid Test Data Through Data Cloning</a>. Future Generation Computer Systems (In press)
+
++ Javier Flores, Kashif Rabbani, Sergi Nadal, Cristina Gómez, Oscar Romero, Emmanuel Jamin, Stamatia Dasiopoulou: <a href="https://www.semantic-web-journal.net/content/incremental-schema-integration-data-wrangling-knowledge-graphs-0" target="_blank">Incremental Schema Integration for Data Wrangling via Knowledge Graphs</a>. Semantic Web Journal (In press)
+
++ Moditha Hewasinghage, Sergi Nadal, Alberto Abelló, Esteban Zimányi: <a href="https://doi.org/10.1007/s10115-023-01828-3" target="_blank">Automated Database Design for Document Stores with Multicriteria Optimization</a>. Knowledge and Information Systems (In press)
+
+## 2022
+
++ Sergi Nadal, Petar Jovanovic, Besim Bilalli, Oscar Romero: <a href="https://doi.org/10.1186/s40537-022-00673-5" target="_blank">Operationalizing and automating Data Governance</a>. J. Big Data 9(1): 117
+
++ Carles Rubio, Allisson Dantas de Oliveira, Sergi Nadal, Besim Bilalli, Francesc Zarzuela, Mateu Espasa, Elena Sulleiro, Mercedes Bosch, Anna Veiga, Alberto Abelló, Daniel López-Codina, Tomàs Pumarola Suñé, Elisa Sayrol Clols and Joan Joseph-Munné: <a href="https://www.frontiersin.org/articles/10.3389/fmicb.2022.1006659/full" target="_blank">Advances and challenges in automated malaria diagnosis using digital microscopy imaging with artificial intelligence tools: A review</a>. Front. Microbiol. 13:1006659
+
++ Yalei Li, Sergi Nadal, Oscar Romero: <a href="https://doi.org/10.1007/978-3-031-15740-0_9" target="_blank">A Data Quality Framework for Graph-Based Virtual Data Integration Systems</a>. ADBIS 2022: 104-117
+
++ Alberto Abelló, Sergi Nadal: <a href="http://ceur-ws.org/Vol-3135/dataplat_keynote1.pdf" target="_blank">Big DataBase Management System</a>. EDBT/ICDT Workshops 2022
+
++ Sergi Nadal, Alberto Abelló, Oscar Romero, Stijn Vansummeren, Panos Vassiliadis: <a href="https://doi.org/10.1109/ICDE53745.2022.00130" target="_blank">Graph-Driven Federated Data Management (Extended Abstract)</a>. ICDE 2022: 1507-1508
+
++ Carles Farré, Javier Flores, Sergi Nadal, Alejandra Volkova: <a href="http://ceur-ws.org/Vol-3144/RP-paper2.pdf" target="_blank">D3M: Automated Data-Driven Decision Making</a>. RCIS Workshops 2022
+
++ Javier Flores, Emmanuel Jamin, Sergi Nadal, Oscar Romero: <a href="http://ceur-ws.org/Vol-3254/paper402.pdf" target="_blank">The Knowledge Graph Lifecycle in NTT DATA</a>. ISWC (Posters/Demos/Industry) 2022
+
+## 2021
 
 + Petar Jovanovic, Sergi Nadal, Oscar Romero, Alberto Abelló, Besim Bilalli: <a href="https://doi.org/10.1007/s10796-020-10001-y" target="_blank">Quarry: A User-centered Big Data Integration Platform</a>. Inf. Syst. Frontiers 23(1): 9-33
 
