@@ -3,7 +3,6 @@
 # Fields
 #   year, level (BSc or MSc), student, title, programme   required
 #   with   co-supervisors, if any
-#   url    optional, link to the thesis (for example on UPCommons)
 #   status ongoing, for a thesis not defended yet (year = the year it started).
 #          Remove the line, and set the year of the defence, once it is defended.
 

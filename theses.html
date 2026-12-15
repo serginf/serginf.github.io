@@ -40,7 +40,7 @@ description: Bachelor's and master's theses supervised by Sergi Nadal at UPC, by
   <div class="stack gap-m">
     {%- for t in y.items %}
     <article class="pub">
-      <span class="pub-title">{% if t.url %}<a href="{{ t.url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</span>
+      <span class="pub-title">{{ t.title }}</span>
       <span class="pub-authors"><b>{{ t.student }}</b>{% if t.with %} · with {{ t.with }}{% endif %}</span>
       <span class="pub-meta"><span class="chip">{{ t.level }}</span><span>{{ t.programme }}</span></span>
     </article>
