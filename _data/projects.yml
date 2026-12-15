@@ -1,0 +1,30 @@
+# Software and funded projects on the home page, in the order shown.
+items:
+  - name: FREYJA
+    desc: >-
+      Join discovery for data lakes. A model over data profiles, trained once,
+      ranks candidate joins on lakes it has never seen. Runs inside Aran.
+    meta: software · TKDE 2026 · EDBT 2025 demo
+  - name: Nextia
+    url: https://github.com/dtak-upc
+    desc: Libraries for schema bootstrapping, integration, join discovery and query rewriting.
+    meta: software · github.com/dtak-upc
+  - name: TALC
+    desc: Towards an automated, AI-centric data life cycle.
+    meta: Spanish State Research Agency · PI · 2024–2027
+  - name: ExtremeXP
+    url: https://extremexp.eu/
+    desc: Experiment-driven analytics that keep the user in the loop.
+    meta: Horizon Europe · task leader
+  - name: CyclOps
+    url: https://www.cyclopsproject.eu/
+    desc: Automated management and governance of the data life cycle, for sharing data in data spaces.
+    meta: Horizon Europe
+  - name: UPCxels
+    desc: A data-space demonstrator for the agri-food sector.
+    meta: work package leader · 2024–2025
+
+# One line under the list.
+earlier: >-
+  Earlier: data discovery over Barcelona's open data (City Council, PI,
+  2021–22), ODIN (AGAUR Llavor, 2022–23), DEDS, SUPERSEDE.

@@ -1,0 +1,46 @@
+---
+title: Publications
+permalink: /publications/
+description: All publications by Sergi Nadal, by year, with search and filters by type.
+---
+{%- assign pubs = site.data.publications -%}
+{%- assign p = site.data.profile -%}
+<header class="page-head">
+  <h1>Publications</h1>
+  <p class="muted">{{ pubs | size }} entries, newest first. Also on {% for l in p.links %}{% if l.name == "dblp" %}<a class="acc" href="{{ l.url }}">DBLP</a>{% endif %}{% endfor %} and {% for l in p.links %}{% if l.name == "scholar" %}<a class="acc" href="{{ l.url }}">Google Scholar</a>{% endif %}{% endfor %}.</p>
+</header>
+
+<div class="tools js-only">
+  <label for="pub-search">
+    <span class="mono muted" style="font-size: 12px">search titles, authors or venues</span>
+    <input id="pub-search" type="search" placeholder="e.g. join discovery, EDBT, Romero" autocomplete="off">
+  </label>
+  <div class="filters" role="group" aria-label="Filter by type">
+    <button type="button" data-filter="all" aria-pressed="true">All <span data-count>{{ pubs | size }}</span></button>
+    {%- assign kinds = "journal:Journals|conference:Conferences|workshop:Workshops and demos|preprint:Preprints|chapter:Chapters" | split: "|" %}
+    {%- for k in kinds %}
+    {%- assign kv = k | split: ":" %}
+    {%- assign n = pubs | where: "type", kv[0] | size %}
+    {%- if n > 0 %}
+    <button type="button" data-filter="{{ kv[0] }}" aria-pressed="false">{{ kv[1] }} <span data-count>{{ n }}</span></button>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+</div>
+
+<p class="muted" id="pub-empty" hidden style="padding-bottom: 24px">No publications match this search. Clear the search box or pick "All".</p>
+
+{%- assign years = pubs | group_by: "year" | sort: "name" | reverse %}
+{%- for y in years %}
+<section class="row pub-year">
+  <h2 class="year">
+    <span class="year-n">{{ y.name }}</span>
+    <span class="label" style="padding: 0" data-year-count>{{ y.items | size }} {% if y.items.size == 1 %}entry{% else %}entries{% endif %}</span>
+  </h2>
+  <div class="stack gap-m">
+    {%- for pub in y.items %}
+    {% include pub.html p=pub %}
+    {%- endfor %}
+  </div>
+</section>
+{%- endfor %}

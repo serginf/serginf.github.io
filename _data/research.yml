@@ -1,0 +1,21 @@
+# Research lines on the home page, and the topics on the "join us" page.
+- name: Data discovery
+  short: Discovery
+  desc: Finding the datasets worth joining among thousands in a data lake, at interactive speed.
+  refs: FREYJA · TKDE 2026 · DIADA
+  topic: Finding joinable and related datasets in data lakes.
+- name: Data integration
+  short: Integration
+  desc: Graph-based integration of sources that disagree on format, naming and shape, including text.
+  refs: TKDE 2023 · LOKI · ICDE 2024 · Aran
+  topic: Graph-based integration, schema alignment, text as a source.
+- name: Data governance and validation
+  short: Governance
+  desc: Turning governance and validation rules into something a system can run and check.
+  refs: Data Sci. Eng. 2026 · J. Big Data 2022
+  topic: Running and checking governance and validation rules.
+- name: Data management for ML
+  short: Data for ML
+  desc: Reusing and selecting machine learning pipelines by cost, across collaborating teams.
+  refs: HYPPO · ICDE 2024 · CAPS · PVLDB 2026
+  topic: Cost-aware reuse and selection of ML pipelines.

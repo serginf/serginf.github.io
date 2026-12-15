@@ -1,0 +1,9 @@
+{%- comment -%}
+  The address, written so that it is not whole anywhere in the page source.
+  Scripts on: it is put together when the visitor asks for it.
+  Scripts off: the "[at]" form below stays visible.
+{%- endcomment -%}
+{%- assign p = site.data.profile -%}
+<span class="mono" data-email data-u="{{ p.email_user }}" data-d="{{ p.email_domain }}">{{ p.email_user }} [at] {{ p.email_domain }}</span>
+<a data-email-link hidden>open in mail app</a>
+<button type="button" data-email-copy hidden>copy</button>

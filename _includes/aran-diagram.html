@@ -1,0 +1,53 @@
+{%- comment -%}
+  The overview figure from the Aran website (dtak-upc.github.io/aran), redrawn
+  as one SVG so it follows this site's light and dark themes.
+  Sources on the left, the integrated graph in the middle, consumers on the right.
+{%- endcomment -%}
+<svg class="dg" viewBox="0 0 410 258" role="img" aria-label="Sources such as a PostgreSQL database, a CSV file, an S3 bucket and a Singer tap flow into Aran as one graph. The graph is read through queries in OQL and SQL, through tools over JDBC, REST, Iceberg and Python, and by AI agents over read-only MCP.">
+  <g class="dg-in">
+    <path d="M106 33C118 33 116 129 128 129"/>
+    <path d="M106 97C118 97 120 129 128 129"/>
+    <path d="M106 161C118 161 120 129 128 129"/>
+    <path d="M106 225C118 225 116 129 128 129"/>
+  </g>
+  <g class="dg-out">
+    <path d="M218 129C230 129 228 47 240 47"/>
+    <path d="M218 129H240"/>
+    <path d="M218 129C230 129 228 211 240 211"/>
+  </g>
+
+  <g class="dg-node">
+    <rect x=".5" y="10" width="105.5" height="46" rx="8"/>
+    <rect x=".5" y="74" width="105.5" height="46" rx="8"/>
+    <rect x=".5" y="138" width="105.5" height="46" rx="8"/>
+    <rect x=".5" y="202" width="105.5" height="46" rx="8"/>
+    <rect x="240" y="20" width="169.5" height="54" rx="8"/>
+    <rect x="240" y="102" width="169.5" height="54" rx="8"/>
+    <rect x="240" y="184" width="169.5" height="54" rx="8"/>
+  </g>
+
+  <g class="dg-icon">
+    <svg x="8" y="25" width="16" height="16" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="7" ry="2.5"/><path d="M5 5v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V5"/><path d="M5 11v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6"/></svg>
+    <svg x="8" y="89" width="16" height="16" viewBox="0 0 24 24"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v4h4"/><path d="M9 13h6M9 17h6"/></svg>
+    <svg x="8" y="153" width="16" height="16" viewBox="0 0 24 24"><rect x="5" y="9" width="12" height="9" rx="1.5"/><rect class="dg-over" x="8" y="5" width="12" height="9" rx="1.5"/></svg>
+    <svg x="8" y="217" width="16" height="16" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><ellipse cx="12" cy="12" rx="3.4" ry="8"/><path d="M4 12h16"/></svg>
+  </g>
+  <g class="dg-label">
+    <text x="29" y="37.5">PostgreSQL</text>
+    <text x="29" y="101.5">CSV file</text>
+    <text x="29" y="165.5">S3 bucket</text>
+    <text x="29" y="229.5">Singer tap</text>
+    <text x="252" y="44">Query</text>
+    <text x="252" y="126">Tools</text>
+    <text x="252" y="208">AI agents</text>
+  </g>
+  <g class="dg-sub">
+    <text x="252" y="60">OQL and SQL</text>
+    <text x="252" y="142">JDBC, REST, Iceberg, Python</text>
+    <text x="252" y="224">MCP, read-only</text>
+  </g>
+
+  <rect class="dg-graph" x="128" y="79" width="90" height="100" rx="8"/>
+  <svg class="dg-cluster" x="158" y="101" width="30" height="30" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="12" r="2.2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M6.7 7.2 10.4 10.6M17.3 7.2 13.6 10.6M10.4 13.4 7.3 16.2M13.6 13.4 16.7 16.2"/></svg>
+  <text class="dg-graph-label" x="173" y="155" text-anchor="middle">One graph</text>
+</svg>

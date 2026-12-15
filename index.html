@@ -1,0 +1,155 @@
+---
+permalink: /
+description: >-
+  Sergi Nadal, Associate Professor at UPC (Barcelona). Research on data
+  discovery and data integration; publications, students, projects and
+  teaching.
+redirect_from:
+  - /about/
+  - /about.html
+  - /teaching/
+  - /service/
+  - /projects/
+---
+{%- assign p = site.data.profile -%}
+{%- assign f = site.data.featured -%}
+<header class="hero">
+  <img src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}" width="112" height="112">
+  <div class="hero-text">
+    <div>
+      <h1>{{ p.name }}</h1>
+      <p class="role">{{ p.role }} · <a href="{{ p.group_url }}">{{ p.group }}</a> · {{ p.institution }}</p>
+    </div>
+    <p class="lead">{{ p.lead }}</p>
+    <p class="bio">{{ p.bio }}</p>
+    <div class="links">
+      <button class="pill js-only" type="button" data-email-toggle aria-expanded="false" aria-controls="contact">contact</button>
+      {%- for l in p.links %}
+      <a href="{{ l.url }}" rel="me">{{ l.name }}</a>
+      {%- endfor %}
+    </div>
+    <div class="reveal" id="contact" data-collapsible>
+      {% include email.html %}
+      <span class="muted">Prospective student? <a href="{{ '/join/' | relative_url }}">Read this first</a>.</span>
+    </div>
+  </div>
+</header>
+
+<a class="callout" href="{{ '/join/' | relative_url }}">
+  <span><b>Open to students and collaborators.</b> <span class="muted">Master theses, PhD positions and pilots with Aran.</span></span>
+  <span class="more">How to work with me →</span>
+</a>
+
+<section class="row" aria-labelledby="h-featured">
+  <h2 class="label" id="h-featured">featured</h2>
+  <article class="feature">
+    <div class="feature-text">
+      <div class="feature-head">
+        {% include aran-mark.html size=26 %}
+        <h3>{{ f.name }}</h3>
+        {%- for b in f.badges %}
+        <span class="chip">{{ b }}</span>
+        {%- endfor %}
+      </div>
+      <p style="font-weight: 500; line-height: 1.45">{{ f.tagline }}</p>
+      <p class="muted small" style="line-height: 1.55">{{ f.description }}</p>
+      <div class="feature-links">
+        {%- for l in f.links %}
+        <a href="{{ l.url }}">{{ l.name }}</a>
+        {%- endfor %}
+      </div>
+    </div>
+    <figure class="diagram">
+      {% include aran-diagram.html %}
+      <figcaption class="meta">{{ f.caption }}</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section class="row" id="research" aria-labelledby="h-research">
+  <h2 class="label" id="h-research">research</h2>
+  <div class="lines">
+    {%- for r in site.data.research %}
+    <div class="stack" style="gap: 3px">
+      <h3 class="item-h">{{ r.name }}</h3>
+      <p class="muted">{{ r.desc }}</p>
+      <p class="meta">{{ r.refs }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="row" id="publications" aria-labelledby="h-pubs">
+  <h2 class="label" id="h-pubs">selected publications</h2>
+  <div class="stack gap-m">
+    {%- assign selected = site.data.publications | where: "selected", true %}
+    {%- for pub in selected %}
+    {% include pub.html p=pub compact=true %}
+    {%- endfor %}
+    <a class="more" href="{{ '/publications/' | relative_url }}">All {{ site.data.publications | size }} publications, with search and filters →</a>
+  </div>
+</section>
+
+<section class="row" id="projects" aria-labelledby="h-soft">
+  <h2 class="label" id="h-soft">software and projects</h2>
+  <div class="stack gap-l">
+    <div class="stack">
+      {%- for it in site.data.projects.items %}
+      <div class="kv">
+        {% if it.url %}<a class="item-h" href="{{ it.url }}">{{ it.name }}</a>{% else %}<span class="item-h">{{ it.name }}</span>{% endif %}
+        <div class="stack" style="gap: 1px"><span class="muted">{{ it.desc }}</span><span class="meta">{{ it.meta }}</span></div>
+      </div>
+      {%- endfor %}
+    </div>
+    <span class="muted small">{{ site.data.projects.earlier }} All group projects are on the <a class="acc" href="https://dtak.upc.edu/en/research/projects">DTAK projects page</a>.</span>
+  </div>
+</section>
+
+<section class="row" id="students" aria-labelledby="h-students">
+  <h2 class="label" id="h-students">students</h2>
+  <div class="stack gap-m">
+    <div class="stack gap-s">
+      <span class="sub">PhD, current</span>
+      {%- for s in site.data.students.current %}
+      <span><b class="strong">{{ s.name }}</b> <span class="muted">· {{ s.topic }}{% if s.meta %} · {{ s.meta }}{% endif %}</span></span>
+      {%- endfor %}
+    </div>
+    <div class="stack gap-s">
+      <span class="sub">PhD, graduated</span>
+      {%- for s in site.data.students.graduated %}
+      <span><b class="strong">{{ s.name }}</b> <span class="muted">· {{ s.year }} · {% if s.thesis_url %}<a class="acc" href="{{ s.thesis_url }}">{{ s.topic }}</a>{% else %}{{ s.topic }}{% endif %}{% if s.meta %} · {{ s.meta }}{% endif %}{% if s.now %} · now at {{ s.now }}{% endif %}</span></span>
+      {%- endfor %}
+    </div>
+    <span class="muted small">{{ site.data.students.others }} <a class="acc" href="{{ '/join/' | relative_url }}">Open topics and how to apply →</a></span>
+  </div>
+</section>
+
+<section class="row" id="teaching" aria-labelledby="h-teach">
+  <h2 class="label" id="h-teach">teaching</h2>
+  <div class="stack gap-s">
+    {%- for c in site.data.teaching.courses %}
+    <span><b class="strong">{{ c.name }}</b> <span class="muted">· {{ c.where }}</span></span>
+    {%- endfor %}
+    {%- if site.data.teaching.note %}
+    <span class="muted small" style="padding-top: 4px">{{ site.data.teaching.note }}</span>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="row" id="service" aria-labelledby="h-service">
+  <h2 class="label" id="h-service">service</h2>
+  <div class="stack gap-s">
+    {%- for s in site.data.service %}
+    <span><b class="strong">{{ s.name }}</b> <span class="muted">· {{ s.what | escape }}</span></span>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="row" aria-labelledby="h-recog">
+  <h2 class="label" id="h-recog">recognition</h2>
+  <div class="stack gap-s">
+    {%- for a in site.data.awards %}
+    <span><span class="meta" style="display: inline-block; min-width: 44px">{{ a.year }}</span> {% if a.url %}<a class="strong" href="{{ a.url }}">{{ a.name }}</a>{% else %}<b class="strong">{{ a.name }}</b>{% endif %} <span class="muted">· {{ a.by }}</span></span>
+    {%- endfor %}
+  </div>
+</section>
