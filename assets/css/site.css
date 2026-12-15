@@ -14,7 +14,7 @@
    small mono label on the left and its content on the right. */
 :root{
   --bg:#ffffff; --fg:#16171a; --muted:#5b5d66; --line:#e6e6ea;
-  --accent:#2f5bd3; --chip:#f4f5f8;
+  --accent:#2f5bd3; --chip:#f4f5f8; --aran:#6d28d9;
   --sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
   color-scheme:light;
@@ -22,12 +22,12 @@
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     --bg:#111214; --fg:#ececee; --muted:#a3a3ab; --line:#2a2b30;
-    --accent:#8fb4ff; --chip:#1b1d22; color-scheme:dark;
+    --accent:#8fb4ff; --chip:#1b1d22; --aran:#a78bfa; color-scheme:dark;
   }
 }
 :root[data-theme="dark"]{
   --bg:#111214; --fg:#ececee; --muted:#a3a3ab; --line:#2a2b30;
-  --accent:#8fb4ff; --chip:#1b1d22; color-scheme:dark;
+  --accent:#8fb4ff; --chip:#1b1d22; --aran:#a78bfa; color-scheme:dark;
 }
 
 *,*::before,*::after{box-sizing:border-box}
@@ -104,14 +104,24 @@ a.item-h{font-weight:500}
 a.callout:hover{text-decoration:none;box-shadow:inset 0 0 0 1px var(--line)}
 
 /* Home: featured system */
-.feature{display:grid;grid-template-columns:minmax(0,1fr) 336px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.feature{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .feature-text{display:flex;flex-direction:column;gap:10px;padding:20px 22px;min-width:0}
 .feature-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
 .feature-head h3{font-size:19px;font-weight:600;letter-spacing:-0.01em;margin-right:6px}
 .feature-links{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;font-weight:500;color:var(--accent)}
-.code{display:flex;flex-direction:column;justify-content:center;gap:12px;padding:20px 16px;background:var(--chip);border-left:1px solid var(--line);min-width:0}
-.code pre{margin:0;font-family:var(--mono);font-size:11px;line-height:1.7;white-space:pre;overflow-x:auto}
-.kw{color:var(--accent);font-weight:500}
+.diagram{display:flex;flex-direction:column;justify-content:center;gap:12px;margin:0;padding:20px 16px;background:var(--chip);border-left:1px solid var(--line);min-width:0;text-align:center}
+.dg{display:block;width:100%;height:auto;font-family:var(--sans)}
+.dg path,.dg circle,.dg ellipse,.dg rect{fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.dg-in path{stroke:color-mix(in srgb,var(--muted) 40%,transparent)}
+.dg-out path{stroke:var(--aran);opacity:.5}
+.dg .dg-node rect{fill:var(--bg);stroke:var(--line);stroke-width:1}
+.dg-icon *{stroke:var(--muted)}
+.dg .dg-icon .dg-over{fill:var(--bg)}
+.dg-label text,.dg-graph-label{font-size:13px;font-weight:600;fill:var(--fg)}
+.dg-sub text{font-size:10.5px;fill:var(--muted)}
+.dg rect.dg-graph{fill:color-mix(in srgb,var(--aran) 7%,var(--bg));stroke:var(--aran)}
+.dg-cluster *{stroke:var(--aran)}
+.dg .dg-graph-label{fill:var(--aran)}
 .lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px}
 .lines p{font-size:14px;line-height:1.5}
 
@@ -153,7 +163,7 @@ a.callout:hover{text-decoration:none;box-shadow:inset 0 0 0 1px var(--line)}
   .hero img{width:88px;height:88px}
   .hero h1{font-size:32px}
   .feature{grid-template-columns:1fr}
-  .code{border-left:0;border-top:1px solid var(--line)}
+  .diagram{border-left:0;border-top:1px solid var(--line)}
   .lines,.cases{grid-template-columns:1fr}
   .kv,.kv.wide{grid-template-columns:1fr}
 }

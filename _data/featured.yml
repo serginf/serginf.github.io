@@ -13,9 +13,5 @@ links:
     url: https://dtak-upc.github.io/aran/
   - name: GitHub
     url: https://github.com/dtak-upc/aran
-  - name: What works today
-    url: https://dtak-upc.github.io/aran/docs/reference/status
-note: I designed Aran and lead its development. It succeeds ODIN and builds on FREYJA.
-caption: >-
-  One query in OQL. The rows come from two unrelated paper databases, and the
-  query names neither.
+# Shown under the figure (the figure itself is _includes/aran-diagram.html).
+caption: Many kinds of source in, one queryable vocabulary out.

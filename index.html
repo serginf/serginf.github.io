@@ -58,15 +58,11 @@ redirect_from:
         <a href="{{ l.url }}">{{ l.name }}</a>
         {%- endfor %}
       </div>
-      <p class="meta">{{ f.note }}</p>
     </div>
-    <div class="code">
-<pre><span class="kw">SELECT</span> IPaper.title, IPaper.year,
-       Int_researchers.full_name
-<span class="kw">FROM</span> IPaper -[hasAuthor]-&gt; Int_researchers
-<span class="kw">WHERE</span> Int_researchers.affiliation = 'UPC'</pre>
-      <span class="meta">{{ f.caption }}</span>
-    </div>
+    <figure class="diagram">
+      {% include aran-diagram.html %}
+      <figcaption class="meta">{{ f.caption }}</figcaption>
+    </figure>
   </article>
 </section>
 
