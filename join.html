@@ -3,29 +3,13 @@ title: Work with me
 permalink: /join/
 description: >-
   How to do a master or PhD thesis with Sergi Nadal at UPC, or start a
-  collaboration: what is on offer, what to send, and how to get in touch.
+  collaboration: topics, the research group, and how to get in touch.
 ---
 {%- assign j = site.data.join -%}
 <header class="page-head">
   <h1>Work with me</h1>
   <p class="muted" style="font-size: 17px">{{ j.intro }}</p>
 </header>
-
-<section class="row" aria-labelledby="j-case">
-  <h2 class="label" id="j-case">your case</h2>
-  <div class="cases">
-    {%- for c in j.cases %}
-    <article class="case">
-      <div class="case-head">
-        <h3>{{ c.who }}</h3>
-        <span class="mono acc" style="font-size: 12px">{{ c.tags }}</span>
-      </div>
-      <p>{{ c.offer | replace: "<a ", "<a class='acc' " }}</p>
-      <p class="muted"><b class="strong" style="color: var(--fg)">Send</b> {{ c.send }}</p>
-    </article>
-    {%- endfor %}
-  </div>
-</section>
 
 <section class="row" aria-labelledby="j-topics">
   <h2 class="label" id="j-topics">topics</h2>
@@ -66,7 +50,7 @@ description: >-
 <section class="row" aria-labelledby="j-write">
   <h2 class="label" id="j-write">before you write</h2>
   <div class="stack" style="gap: 12px">
-    <p>Start the subject with the tag of your case, for example <span class="mono" style="font-size: 13.5px">[MSc thesis] Join discovery over text columns</span>. Write a few sentences in your own words: they tell me more than a polished template.</p>
+    <p>Start the subject with what you are looking for, for example <span class="mono" style="font-size: 13.5px">[MSc thesis] Join discovery over text columns</span>. Write a few sentences in your own words: they tell me more than a polished template.</p>
     <p class="muted">I read every message but cannot answer all of them. One reminder after a week is fine.</p>
     <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px">
       <button class="pill big js-only" type="button" data-email-toggle data-label-show="Show email address" data-label-hide="Hide email address" aria-expanded="false" aria-controls="contact">Show email address</button>
@@ -74,17 +58,5 @@ description: >-
         {% include email.html %}
       </span>
     </div>
-  </div>
-</section>
-
-<section class="row" aria-labelledby="j-faq">
-  <h2 class="label" id="j-faq">questions</h2>
-  <div class="stack">
-    {%- for q in j.faq %}
-    <details class="faq">
-      <summary>{{ q.q }}</summary>
-      <p>{{ q.a }}</p>
-    </details>
-    {%- endfor %}
   </div>
 </section>

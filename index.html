@@ -73,7 +73,7 @@ redirect_from:
     <div class="stack" style="gap: 3px">
       <h3 class="item-h">{{ r.name }}</h3>
       <p class="muted">{{ r.desc }}</p>
-      <p class="meta">{{ r.refs }}</p>
+      <p class="meta">{% for l in r.refs %}<a class="acc" href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
     </div>
     {%- endfor %}
   </div>

@@ -20,8 +20,8 @@ bio: >-
 
 # The address is never written whole in the page: it is put together only when
 # a visitor clicks "contact".
-email_user: snadal
-email_domain: essi.upc.edu
+email_user: sergi.nadal
+email_domain: upc.edu
 
 links:
   - name: scholar
