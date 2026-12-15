@@ -1,0 +1,43 @@
+{%- comment -%} Publications page, in English and Catalan. {%- endcomment -%}
+{%- include lang.html -%}
+{%- assign pubs = site.data.publications -%}
+{%- assign me = site.data.profile -%}
+{%- assign npubs = pubs | size | append: "" -%}
+<header class="page-head">
+  <h1>{{ t.pubs_title }}</h1>
+  <p class="muted">{{ t.pubs_intro | replace: "%n", npubs }} {% for l in me.links %}{% if l.name == "dblp" %}<a class="acc" href="{{ l.url }}">DBLP</a>{% endif %}{% endfor %} {{ t.and }} {% for l in me.links %}{% if l.name == "scholar" %}<a class="acc" href="{{ l.url }}">Google Scholar</a>{% endif %}{% endfor %}.</p>
+</header>
+
+<div class="tools js-only">
+  <label for="pub-search">
+    <span class="mono muted" style="font-size: 12px">{{ t.search_label }}</span>
+    <input id="pub-search" type="search" autocomplete="off">
+  </label>
+  <div class="filters" role="group" aria-label="{{ t.filter_label }}">
+    <button type="button" data-filter="all" aria-pressed="true">{{ t.all }} <span data-count>{{ npubs }}</span></button>
+    {%- assign kinds = "journal,conference,workshop,preprint,chapter" | split: "," %}
+    {%- for k in kinds %}
+    {%- assign n = pubs | where: "type", k | size %}
+    {%- if n > 0 %}
+    <button type="button" data-filter="{{ k }}" aria-pressed="false">{{ t.filters[k] }} <span data-count>{{ n }}</span></button>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+</div>
+
+<p class="muted" id="pub-empty" hidden style="padding-bottom: 24px">{{ t.pubs_empty }}</p>
+
+{%- assign years = pubs | group_by: "year" | sort: "name" | reverse %}
+{%- for y in years %}
+<section class="row pub-year">
+  <h2 class="year">
+    <span class="year-n">{{ y.name }}</span>
+    <span class="label" style="padding: 0" data-year-count>{{ y.items | size }} {% if y.items.size == 1 %}{{ t.entry }}{% else %}{{ t.entries }}{% endif %}</span>
+  </h2>
+  <div class="stack gap-m">
+    {%- for pub in y.items %}
+    {% include pub.html p=pub %}
+    {%- endfor %}
+  </div>
+</section>
+{%- endfor %}

@@ -2,6 +2,9 @@
 intro: >-
   At DTAK we supervise master and PhD theses, and we collaborate with
   organisations that have a real data integration problem.
+intro_ca: >-
+  A DTAK dirigim tesis de màster i de doctorat, i col·laborem amb
+  organitzacions que tenen un problema real d'integració de dades.
 
 group_areas:
   - Automated data governance
@@ -9,3 +12,9 @@ group_areas:
   - Data quality
   - Knowledge-enhanced AI
   - Scalable data architectures
+group_areas_ca:
+  - Governança de dades automatitzada
+  - Descobriment i integració de dades
+  - Qualitat de dades
+  - IA enriquida amb coneixement
+  - Arquitectures de dades escalables

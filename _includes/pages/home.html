@@ -1,0 +1,152 @@
+{%- comment -%} Home page, in English (/) and Catalan (/ca/). {%- endcomment -%}
+{%- include lang.html -%}
+{%- assign me = site.data.profile -%}
+{%- assign f = site.data.featured -%}
+<header class="hero">
+  <img src="{{ me.photo | relative_url }}" alt="{{ t.portrait }} {{ me.name }}" width="112" height="112">
+  <div class="hero-text">
+    <div>
+      <h1>{{ me.name }}</h1>
+      <p class="role">{% include t.html o=me k="role" %} · <a href="{{ me.group_url }}">{% include t.html o=me k="group" %}</a> · {{ me.institution }}</p>
+    </div>
+    <p class="lead">{% include t.html o=me k="lead" %}</p>
+    <p class="bio">{% include t.html o=me k="bio" %}</p>
+    <div class="links">
+      <button class="pill js-only" type="button" data-email-toggle aria-expanded="false" aria-controls="contact">{{ t.contact }}</button>
+      {%- for l in me.links %}
+      <a href="{{ l.url }}" rel="me">{{ l.name }}</a>
+      {%- endfor %}
+    </div>
+    <div class="reveal" id="contact" data-collapsible>
+      {% include email.html %}
+      <span class="muted">{{ t.prospective }} <a href="{{ u.join | relative_url }}">{{ t.read_first }}</a>.</span>
+    </div>
+  </div>
+</header>
+
+<a class="callout" href="{{ u.join | relative_url }}">
+  <span><b>{{ t.callout_strong }}</b> <span class="muted">{{ t.callout }}</span></span>
+  <span class="more">{{ t.callout_link }}</span>
+</a>
+
+<section class="row" aria-labelledby="h-featured">
+  <h2 class="label" id="h-featured">{{ t.featured }}</h2>
+  <article class="feature">
+    <div class="feature-text">
+      <div class="feature-head">
+        {% include aran-mark.html size=26 %}
+        <h3>{{ f.name }}</h3>
+        {%- assign bk = "badges_" | append: lang %}
+        {%- assign badges = f[bk] | default: f.badges %}
+        {%- for b in badges %}
+        <span class="chip">{{ b }}</span>
+        {%- endfor %}
+      </div>
+      <p style="font-weight: 500; line-height: 1.45">{% include t.html o=f k="tagline" %}</p>
+      <p class="muted small" style="line-height: 1.55">{% include t.html o=f k="description" %}</p>
+      <div class="feature-links">
+        {%- for l in f.links %}
+        <a href="{{ l.url }}">{% include t.html o=l k="name" %}</a>
+        {%- endfor %}
+      </div>
+    </div>
+    <figure class="diagram">
+      {% include aran-diagram.html %}
+      <figcaption class="meta">{% include t.html o=f k="caption" %}</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section class="row" id="research" aria-labelledby="h-research">
+  <h2 class="label" id="h-research">{{ t.research }}</h2>
+  <div class="lines">
+    {%- for r in site.data.research %}
+    <div class="stack" style="gap: 3px">
+      <h3 class="item-h">{% include t.html o=r k="name" %}</h3>
+      <p class="muted">{% include t.html o=r k="desc" %}</p>
+      <p class="meta">{% for l in r.refs %}<a class="acc" href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="row" id="publications" aria-labelledby="h-pubs">
+  <h2 class="label" id="h-pubs">{{ t.selected_pubs }}</h2>
+  <div class="stack gap-m">
+    {%- assign selected = site.data.publications | where: "selected", true %}
+    {%- for pub in selected %}
+    {% include pub.html p=pub compact=true %}
+    {%- endfor %}
+    {%- assign npubs = site.data.publications | size | append: "" %}
+    <a class="more" href="{{ u.pubs | relative_url }}">{{ t.all_pubs | replace: "%n", npubs }}</a>
+  </div>
+</section>
+
+<section class="row" id="projects" aria-labelledby="h-soft">
+  <h2 class="label" id="h-soft">{{ t.software }}</h2>
+  <div class="stack gap-l">
+    <div class="stack">
+      {%- for it in site.data.projects.items %}
+      <div class="kv">
+        {% if it.url %}<a class="item-h" href="{{ it.url }}">{{ it.name }}</a>{% else %}<span class="item-h">{{ it.name }}</span>{% endif %}
+        <div class="stack" style="gap: 1px"><span class="muted">{% include t.html o=it k="desc" %}</span><span class="meta">{% include t.html o=it k="meta" %}</span></div>
+      </div>
+      {%- endfor %}
+    </div>
+    <span class="muted small">{% include t.html o=site.data.projects k="earlier" %} {{ t.group_projects }} <a class="acc" href="https://dtak.upc.edu/en/research/projects">{{ t.group_projects_link }}</a>.</span>
+  </div>
+</section>
+
+<section class="row" id="students" aria-labelledby="h-students">
+  <h2 class="label" id="h-students">{{ t.students }}</h2>
+  <div class="stack gap-m">
+    <div class="stack gap-s">
+      <span class="sub">{{ t.phd_current }}</span>
+      {%- for s in site.data.students.current %}
+      <span><b class="strong">{{ s.name }}</b> <span class="muted">· {% include t.html o=s k="topic" %}{% if s.meta %} · {% include t.html o=s k="meta" %}{% endif %}</span></span>
+      {%- endfor %}
+    </div>
+    <div class="stack gap-s">
+      <span class="sub">{{ t.phd_graduated }}</span>
+      {%- for s in site.data.students.graduated %}
+      <span><b class="strong">{{ s.name }}</b> <span class="muted">· {{ s.year }} · {% if s.thesis_url %}<a class="acc" href="{{ s.thesis_url }}">{% include t.html o=s k="topic" %}</a>{% else %}{% include t.html o=s k="topic" %}{% endif %}{% if s.meta %} · {% include t.html o=s k="meta" %}{% endif %}{% if s.now %} · {{ t.now_at }} {{ s.now }}{% endif %}</span></span>
+      {%- endfor %}
+    </div>
+    {%- assign done = site.data.theses | where_exp: "x", "x.status != 'ongoing'" %}
+    {%- assign ongoing = site.data.theses | where: "status", "ongoing" | size %}
+    {%- assign msc = done | where: "level", "MSc" | size | append: "" %}
+    {%- assign bsc = done | where: "level", "BSc" | size | append: "" %}
+    <span class="muted small">{{ t.theses_line | replace: "%m", msc | replace: "%b", bsc }}{% if ongoing > 0 %}, {{ t.theses_ongoing | replace: "%o", ongoing }}{% endif %}. <a class="acc" href="{{ u.theses | relative_url }}">{{ t.all_theses }}</a> <a class="acc" href="{{ u.join | relative_url }}">{{ t.open_topics }}</a></span>
+  </div>
+</section>
+
+<section class="row" id="teaching" aria-labelledby="h-teach">
+  <h2 class="label" id="h-teach">{{ t.teaching }}</h2>
+  <div class="stack gap-s">
+    {%- for c in site.data.teaching.courses %}
+    <span><b class="strong">{% include t.html o=c k="name" %}</b> <span class="muted">· {% include t.html o=c k="where" %}</span></span>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="row" id="service" aria-labelledby="h-service">
+  <h2 class="label" id="h-service">{{ t.roles }}</h2>
+  <div class="stack gap-s">
+    {%- for s in site.data.service.current %}
+    {%- capture what %}{% include t.html o=s k="what" %}{% endcapture %}
+    <span><b class="strong">{% include t.html o=s k="name" %}</b> <span class="muted">· {{ what | escape }}</span></span>
+    {%- endfor %}
+    {%- if site.data.service.earlier %}
+    <span class="muted small" style="padding-top: 4px">{% include t.html o=site.data.service k="earlier" %}</span>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="row" aria-labelledby="h-recog">
+  <h2 class="label" id="h-recog">{{ t.recognition }}</h2>
+  <div class="stack gap-s">
+    {%- for a in site.data.awards %}
+    <span><span class="meta" style="display: inline-block; min-width: 44px">{{ a.year }}</span> {% if a.url %}<a class="strong" href="{{ a.url }}">{% include t.html o=a k="name" %}</a>{% else %}<b class="strong">{% include t.html o=a k="name" %}</b>{% endif %} <span class="muted">· {% include t.html o=a k="by" %}</span></span>
+    {%- endfor %}
+  </div>
+</section>

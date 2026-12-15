@@ -2,13 +2,20 @@
 - year: 2026
   name: Google PhD Fellowship
   by: awarded to my student Marc Maynou
+  by_ca: concedida al meu doctorand Marc Maynou
 - year: 2022
   name: Juan de la Cierva fellowship
+  name_ca: Contracte Juan de la Cierva
   by: Spanish Ministry of Science and Innovation
+  by_ca: Ministeri de Ciència i Innovació
 - year: 2021
   name: Best PhD Thesis Award
+  name_ca: Premi a la millor tesi doctoral
   by: SISTEDES, for theses defended in 2019
+  by_ca: SISTEDES, per a tesis defensades el 2019
   url: https://www.tdx.cat/handle/10803/666947
 - year: 2020
   name: Award for Scientific Research into Urban Challenges
+  name_ca: Premi a la Recerca Científica en Reptes Urbans
   by: Barcelona City Council
+  by_ca: Ajuntament de Barcelona

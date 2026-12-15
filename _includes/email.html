@@ -3,7 +3,7 @@
   Scripts on: it is put together when the visitor asks for it.
   Scripts off: the "[at]" form below stays visible.
 {%- endcomment -%}
-{%- assign p = site.data.profile -%}
-<span class="mono" data-email data-u="{{ p.email_user }}" data-d="{{ p.email_domain }}">{{ p.email_user }} [at] {{ p.email_domain }}</span>
-<a data-email-link hidden>open in mail app</a>
-<button type="button" data-email-copy hidden>copy</button>
+{%- assign me = site.data.profile -%}
+<span class="mono" data-email data-u="{{ me.email_user }}" data-d="{{ me.email_domain }}">{{ me.email_user }} [at] {{ me.email_domain }}</span>
+<a data-email-link hidden>{{ t.open_mail }}</a>
+<button type="button" data-email-copy hidden>{{ t.copy }}</button>

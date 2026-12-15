@@ -3,7 +3,8 @@
   as one SVG so it follows this site's light and dark themes.
   Sources on the left, the integrated graph in the middle, consumers on the right.
 {%- endcomment -%}
-<svg class="dg" viewBox="0 0 410 258" role="img" aria-label="Sources such as a PostgreSQL database, a CSV file, an S3 bucket and a Singer tap flow into Aran as one graph. The graph is read through queries in OQL and SQL, through tools over JDBC, REST, Iceberg and Python, and by AI agents over read-only MCP.">
+{%- assign d = t.diagram -%}
+<svg class="dg" viewBox="0 0 410 258" role="img" aria-label="{{ d.aria | escape }}">
   <g class="dg-in">
     <path d="M106 33C118 33 116 129 128 129"/>
     <path d="M106 97C118 97 120 129 128 129"/>
@@ -34,20 +35,20 @@
   </g>
   <g class="dg-label">
     <text x="29" y="37.5">PostgreSQL</text>
-    <text x="29" y="101.5">CSV file</text>
-    <text x="29" y="165.5">S3 bucket</text>
+    <text x="29" y="101.5">{{ d.csv }}</text>
+    <text x="29" y="165.5">{{ d.s3 }}</text>
     <text x="29" y="229.5">Singer tap</text>
-    <text x="252" y="44">Query</text>
-    <text x="252" y="126">Tools</text>
-    <text x="252" y="208">AI agents</text>
+    <text x="252" y="44">{{ d.query }}</text>
+    <text x="252" y="126">{{ d.tools }}</text>
+    <text x="252" y="208">{{ d.agents }}</text>
   </g>
   <g class="dg-sub">
-    <text x="252" y="60">OQL and SQL</text>
+    <text x="252" y="60">{{ d.oql }}</text>
     <text x="252" y="142">JDBC, REST, Iceberg, Python</text>
-    <text x="252" y="224">MCP, read-only</text>
+    <text x="252" y="224">{{ d.mcp }}</text>
   </g>
 
   <rect class="dg-graph" x="128" y="79" width="90" height="100" rx="8"/>
   <svg class="dg-cluster" x="158" y="101" width="30" height="30" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="12" r="2.2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M6.7 7.2 10.4 10.6M17.3 7.2 13.6 10.6M10.4 13.4 7.3 16.2M13.6 13.4 16.7 16.2"/></svg>
-  <text class="dg-graph-label" x="173" y="155" text-anchor="middle">One graph</text>
+  <text class="dg-graph-label" x="173" y="155" text-anchor="middle">{{ d.graph }}</text>
 </svg>

@@ -64,6 +64,11 @@ html:not(.js) .js-only{display:none}
 .nav-links a[aria-current="page"]{color:var(--fg);box-shadow:0 1.5px 0 var(--fg)}
 .theme{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--muted)}
 .theme:hover{color:var(--fg)}
+.nav-tools{display:flex;align-items:center;gap:14px}
+.langs{display:flex;align-items:center;gap:2px;font-family:var(--mono);font-size:12px}
+.langs a,.langs span{padding:4px 6px;border-radius:6px;color:var(--muted)}
+.langs a:hover{color:var(--fg)}
+.langs [aria-current]{color:var(--fg);background:var(--chip)}
 
 /* Section rows */
 .row{display:grid;grid-template-columns:148px minmax(0,1fr);gap:10px 36px;padding:28px 0;border-top:1px solid var(--line)}
@@ -160,7 +165,7 @@ a.callout:hover{text-decoration:none;box-shadow:inset 0 0 0 1px var(--line)}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto !important}}
 @media print{
-  .nav,.callout,.tools,.theme{display:none}
+  .nav,.callout,.tools,.theme,.langs{display:none}
   .wrap{max-width:none;padding:0}
   a{text-decoration:none}
 }

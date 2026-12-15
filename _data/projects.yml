@@ -4,27 +4,45 @@ items:
     desc: >-
       Join discovery for data lakes. A model over data profiles, trained once,
       ranks candidate joins on lakes it has never seen. Runs inside Aran.
+    desc_ca: >-
+      Descobriment de joins en data lakes. Un model sobre perfils de dades,
+      entrenat una sola vegada, ordena els joins candidats en data lakes que no
+      ha vist mai. Funciona dins d'Aran.
     meta: software · TKDE 2026 · EDBT 2025 demo
+    meta_ca: programari · TKDE 2026 · demo a EDBT 2025
   - name: Nextia
     url: https://github.com/dtak-upc
     desc: Libraries for schema bootstrapping, integration, join discovery and query rewriting.
+    desc_ca: Biblioteques per a l'arrencada d'esquemes, la integració, el descobriment de joins i la reescriptura de consultes.
     meta: software · github.com/dtak-upc
+    meta_ca: programari · github.com/dtak-upc
   - name: TALC
     desc: Towards an automated, AI-centric data life cycle.
+    desc_ca: Cap a un cicle de vida de les dades automatitzat i centrat en la IA.
     meta: Spanish State Research Agency · PI · 2024–2027
+    meta_ca: Agència Estatal de Recerca · IP · 2024–2027
   - name: ExtremeXP
     url: https://extremexp.eu/
     desc: Experiment-driven analytics that keep the user in the loop.
+    desc_ca: Analítica guiada per l'experimentació que manté l'usuari dins del procés.
     meta: Horizon Europe · task leader · ended 2026
+    meta_ca: Horizon Europe · responsable de tasca · finalitzat el 2026
   - name: CyclOps
     url: https://www.cyclopsproject.eu/
     desc: Automated management and governance of the data life cycle, for sharing data in data spaces.
+    desc_ca: Gestió i governança automatitzades del cicle de vida de les dades, per compartir dades en espais de dades.
     meta: Horizon Europe · until 2027
+    meta_ca: Horizon Europe · fins al 2027
   - name: UPCxels
     desc: A data-space demonstrator for the agri-food sector.
+    desc_ca: Un demostrador d'espai de dades per al sector agroalimentari.
     meta: work package leader · 2024–2025
+    meta_ca: responsable de paquet de treball · 2024–2025
 
 # One line under the list.
 earlier: >-
   Earlier: data discovery over Barcelona's open data (City Council, PI,
   2021–22), ODIN (AGAUR Llavor, 2022–23), DEDS, SUPERSEDE.
+earlier_ca: >-
+  Abans: descobriment de dades sobre les dades obertes de Barcelona
+  (Ajuntament, IP, 2021–22), ODIN (AGAUR Llavor, 2022–23), DEDS, SUPERSEDE.

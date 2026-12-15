@@ -1,7 +1,10 @@
 # Who you are: shown in the header of the home page and in search results.
+# A field ending in _ca is the Catalan version of the field above it.
 name: Sergi Nadal
 role: Associate Professor
+role_ca: Professor agregat
 group: DTAK research group
+group_ca: grup de recerca DTAK
 group_url: https://dtak.upc.edu/en
 institution: Universitat Politècnica de Catalunya, Barcelona
 photo: /images/sergi.jpg
@@ -11,12 +14,21 @@ lead: >-
   I work on data discovery and integration: how a system can find, among
   thousands of sources nobody designed to fit together, the ones worth
   combining, and work out how they connect.
+lead_ca: >-
+  Treballo en descobriment i integració de dades: com pot un sistema trobar,
+  entre milers de fonts que ningú no va dissenyar perquè encaixessin, les que
+  val la pena combinar, i esbrinar com es connecten.
 
 # Second paragraph. May contain links.
 bio: >-
   I design methods that do this from lightweight evidence in the data itself,
   and build them into open-source systems that people can run. They come
   together in <a href="https://dtak-upc.github.io/aran/">Aran</a>.
+bio_ca: >-
+  Dissenyo mètodes que ho fan a partir d'indicis lleugers que hi ha a les
+  mateixes dades, i els incorporo a sistemes de codi obert que tothom pot fer
+  servir. Tot plegat conflueix a
+  <a href="https://dtak-upc.github.io/aran/">Aran</a>.
 
 # The address is never written whole in the page: it is put together only when
 # a visitor clicks "contact".
@@ -38,3 +50,4 @@ links:
     url: https://dtak.upc.edu/en/team/sergi-nadal
 
 office: Office Ω-108 · Campus Diagonal Nord · Barcelona
+office_ca: Despatx Ω-108 · Campus Diagonal Nord · Barcelona
