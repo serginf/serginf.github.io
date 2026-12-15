@@ -15,7 +15,7 @@ graduated:
     year: 2025
     topic: mapping bootstrapping and contextual data discovery
     meta: with O. Romero
-    # thesis_url: link to the thesis, when it is online
-    # now: where he works now
+    thesis_url: https://www.tdx.cat/handle/10803/695267
+    now: BASF, Madrid
 
-others: Plus more than twenty bachelor's and master's theses.
+# Bachelor's and master's theses are in _data/theses.yml (shown on /theses/).

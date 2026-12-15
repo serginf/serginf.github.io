@@ -14,6 +14,7 @@ Almost every change is an edit to one file in `_data/`. The pages only lay out w
 | Research lines (home page and the topics on "join us") | `_data/research.yml` |
 | Software and funded projects | `_data/projects.yml` |
 | PhD students, current and graduated | `_data/students.yml` |
+| Bachelor's and master's theses supervised (the /theses/ page) | `_data/theses.yml` |
 | Teaching | `_data/teaching.yml` |
 | Current roles (service) | `_data/service.yml` |
 | Awards | `_data/awards.yml` |
@@ -23,7 +24,7 @@ Each data file starts with a comment that explains its fields.
 
 The rest:
 
-- `index.html`, `publications.html`, `join.html`: the three pages.
+- `index.html`, `publications.html`, `join.html`, `theses.html`: the pages.
 - `_layouts/default.html`, `_includes/`: page frame, navigation and small shared pieces.
 - `assets/css/site.css`: all styling. Colours for the light and dark themes are the variables at the top.
 - `assets/js/site.js`: theme switch, email reveal, publication search. The site reads fine without it.

@@ -15,11 +15,11 @@ items:
   - name: ExtremeXP
     url: https://extremexp.eu/
     desc: Experiment-driven analytics that keep the user in the loop.
-    meta: Horizon Europe · task leader
+    meta: Horizon Europe · task leader · ended 2026
   - name: CyclOps
     url: https://www.cyclopsproject.eu/
     desc: Automated management and governance of the data life cycle, for sharing data in data spaces.
-    meta: Horizon Europe
+    meta: Horizon Europe · until 2027
   - name: UPCxels
     desc: A data-space demonstrator for the agri-food sector.
     meta: work package leader · 2024–2025

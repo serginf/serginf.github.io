@@ -1,0 +1,31 @@
+---
+title: Theses
+permalink: /theses/
+description: Bachelor's and master's theses supervised by Sergi Nadal at UPC, by year.
+---
+{%- assign theses = site.data.theses -%}
+{%- assign msc = theses | where: "level", "MSc" | size -%}
+{%- assign bsc = theses | where: "level", "BSc" | size -%}
+<header class="page-head">
+  <h1>Theses</h1>
+  <p class="muted">{{ msc }} master's and {{ bsc }} bachelor's theses supervised, newest first. PhD students are on the <a class="acc" href="{{ '/' | relative_url }}#students">home page</a>; to do a thesis with us, see <a class="acc" href="{{ '/join/' | relative_url }}">work with us</a>.</p>
+</header>
+
+{%- assign years = theses | group_by: "year" | sort: "name" | reverse %}
+{%- for y in years %}
+<section class="row pub-year">
+  <h2 class="year">
+    <span class="year-n">{{ y.name }}</span>
+    <span class="label" style="padding: 0">{{ y.items | size }} {% if y.items.size == 1 %}thesis{% else %}theses{% endif %}</span>
+  </h2>
+  <div class="stack gap-m">
+    {%- for t in y.items %}
+    <article class="pub">
+      <span class="pub-title">{% if t.url %}<a href="{{ t.url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</span>
+      <span class="pub-authors"><b>{{ t.student }}</b>{% if t.with %} · with {{ t.with }}{% endif %}</span>
+      <span class="pub-meta"><span class="chip">{{ t.level }}</span><span>{{ t.programme }}</span></span>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+{%- endfor %}
