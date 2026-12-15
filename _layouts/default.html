@@ -1,31 +1,57 @@
----
-layout: compress
----
-
-{% include base_path %}
-
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
-
-    {% include scripts.html %}
-
-  </body>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- assign p = site.data.profile -%}
+{%- capture title -%}{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · {{ p.role }} at UPC{% endif %}{%- endcapture -%}
+{%- assign description = page.description | default: site.description %}
+<title>{{ title | escape }}</title>
+<meta name="description" content="{{ description | strip_newlines | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ title | escape }}">
+<meta property="og:description" content="{{ description | strip_newlines | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ p.photo | absolute_url }}">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+<script>
+  // Runs before the page paints: marks that scripts work and restores a chosen theme.
+  document.documentElement.classList.add('js');
+  try {
+    var t = localStorage.getItem('theme');
+    if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) {}
+</script>
+{%- if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ p.name | jsonify }},
+  "jobTitle": {{ p.role | jsonify }},
+  "url": {{ '/' | absolute_url | jsonify }},
+  "image": {{ p.photo | absolute_url | jsonify }},
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Universitat Politècnica de Catalunya" },
+  "sameAs": [{% for l in p.links %}{{ l.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+}
+</script>
+{%- endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  {% include nav.html %}
+  <main id="main">
+{{ content }}
+  </main>
+  <footer class="foot">
+    <span>{{ p.office }}</span>
+    <span>updated {{ site.time | date: "%b %Y" }}{% if page.url == '/' %} · <a href="https://dtak.upc.edu/en/news">group news at dtak.upc.edu →</a>{% endif %}</span>
+  </footer>
+</div>
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+</body>
 </html>

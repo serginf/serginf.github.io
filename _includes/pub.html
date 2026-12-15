@@ -1,0 +1,20 @@
+{%- comment -%} One publication. include.p is an entry of _data/publications.yml. {%- endcomment -%}
+{%- assign p = include.p -%}
+{%- assign labels = "journal:Journal|conference:Conference|workshop:Workshop / demo|preprint:Preprint|chapter:Chapter" | split: "|" -%}
+{%- assign label = p.type -%}
+{%- for l in labels -%}{%- assign kv = l | split: ":" -%}{%- if kv[0] == p.type -%}{%- assign label = kv[1] -%}{%- endif -%}{%- endfor -%}
+<article class="pub" data-type="{{ p.type }}">
+  {% if p.url %}<a class="pub-title" href="{{ p.url }}">{{ p.title | escape }}</a>{% else %}<span class="pub-title">{{ p.title | escape }}</span>{% endif %}
+  <span class="pub-authors">{{ p.authors | escape | replace: "S. Nadal", "<b>S. Nadal</b>" }}</span>
+  <span class="pub-meta">
+    {%- if include.compact -%}
+      {%- assign y = p.year | append: "" -%}
+      <span class="meta"><span style="color: var(--fg)">{{ p.venue | escape }}</span>{% unless p.venue contains y %} · {{ p.year }}{% endunless %}</span>
+    {%- else -%}
+      <span class="chip">{{ label }}</span>
+      <span>{{ p.venue | escape }}</span>
+    {%- endif -%}
+    {%- if p.url %} <a href="{{ p.url }}">{% if p.type == "preprint" %}arXiv{% elsif p.url contains "doi.org" %}doi{% else %}paper{% endif %}</a>{% endif -%}
+    {%- if p.pdf %} <a href="{{ p.pdf | relative_url }}">pdf</a>{% endif -%}
+  </span>
+</article>

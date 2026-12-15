@@ -1,0 +1,21 @@
+# PhD students on the home page.
+current:
+  - name: Marc Maynou
+    topic: data discovery and composition in data lakes (FREYJA, DIADA)
+    meta: since 2024 · Google PhD Fellowship 2026
+  - name: Md Ataur Rahman
+    topic: integrating tables through text (LOKI)
+    meta: since 2021 · with O. Romero and D. Sacharidis, UPC and ULB
+  - name: Antonios Kontaxakis
+    topic: cost-aware ML pipelines (HYPPO, CAPS)
+    meta: since 2021 · with A. Abelló and D. Sacharidis, UPC and ULB
+
+graduated:
+  - name: Javier Flores
+    year: 2025
+    topic: mapping bootstrapping and contextual data discovery
+    meta: with O. Romero
+    # thesis_url: link to the thesis, when it is online
+    # now: where he works now
+
+others: Plus more than twenty bachelor's and master's theses.

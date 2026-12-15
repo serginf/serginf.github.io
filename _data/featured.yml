@@ -1,0 +1,21 @@
+# The highlighted system on the home page.
+name: Aran
+badges:
+  - Apache-2.0
+  - research preview
+tagline: Query data sources that were never designed to fit together.
+description: >-
+  An open-source data integration platform from DTAK. It derives a schema for
+  each source, proposes joins from profiling evidence and gives you one
+  versioned vocabulary to query, served over JDBC, REST, Iceberg and MCP.
+links:
+  - name: Website →
+    url: https://dtak-upc.github.io/aran/
+  - name: GitHub
+    url: https://github.com/dtak-upc/aran
+  - name: What works today
+    url: https://dtak-upc.github.io/aran/docs/reference/status
+note: I designed Aran and lead its development. It succeeds ODIN and builds on FREYJA.
+caption: >-
+  One query in OQL. The rows come from two unrelated paper databases, and the
+  query names neither.

@@ -1,0 +1,37 @@
+# Who you are: shown in the header of the home page and in search results.
+name: Sergi Nadal
+role: Associate Professor
+group: DTAK research group
+group_url: https://dtak.upc.edu/en
+institution: Universitat Politècnica de Catalunya, Barcelona
+photo: /images/sergi.jpg
+
+# First paragraph, larger. Plain text.
+lead: >-
+  I work on data discovery and integration: how a system can find, among
+  thousands of sources nobody designed to fit together, the ones worth
+  combining, and work out how they connect.
+
+# Second paragraph. May contain links.
+bio: >-
+  I design methods that do this from lightweight evidence in the data itself,
+  and build them into open-source systems that people can run. They come
+  together in <a href="https://dtak-upc.github.io/aran/">Aran</a>, the
+  integration engine I designed at the DTAK group.
+
+# The address is never written whole in the page: it is put together only when
+# a visitor clicks "contact".
+email_user: snadal
+email_domain: essi.upc.edu
+
+links:
+  - name: scholar
+    url: https://scholar.google.es/citations?user=7SyAji4AAAAJ
+  - name: dblp
+    url: https://dblp.org/pid/160/1064
+  - name: orcid
+    url: https://orcid.org/0000-0002-8565-952X
+  - name: github
+    url: https://github.com/serginf
+
+office: Office Ω-108 · Campus Diagonal Nord · Barcelona

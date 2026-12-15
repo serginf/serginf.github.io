@@ -1,0 +1,11 @@
+# Teaching on the home page.
+courses:
+  - name: Databases
+    where: BSc in Informatics Engineering · co-responsible
+  - name: Introduction to Databases, Advanced Databases
+    where: BSc in Artificial Intelligence · designed both courses
+  - name: Erasmus Mundus masters BDMA and DEAI
+    where: lecturer
+  - name: Master in Big Data Management and Analytics
+    where: UPC School, for professionals
+note: UPC Award for Quality in University Teaching, 2021.

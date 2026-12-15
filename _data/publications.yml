@@ -1,0 +1,330 @@
+# Publications, newest first. This is the only file the site reads for papers.
+#
+# Fields
+#   year, title, authors, venue   required. Write your own name as "S. Nadal" (shown in bold).
+#   type      journal | conference | workshop | preprint | chapter
+#   url       link to the paper (DOI, arXiv or proceedings page)
+#   pdf       optional, a PDF stored in /files/
+#   selected  true to also list it on the home page (keep about five)
+#
+# New DBLP entries can be added with: python3 scripts/update_publications.py
+# Papers that are not on DBLP (for example from FUTUR) are added here by hand.
+
+- year: 2026
+  type: journal
+  title: "Freyja: Efficient Join Discovery in Data Lakes"
+  authors: "M. Maynou, S. Nadal, R. Panadero, J. Flores, O. Romero, A. Queralt"
+  venue: "IEEE TKDE"
+  url: https://doi.org/10.1109/TKDE.2026.3656786
+  selected: true
+
+- year: 2026
+  type: journal
+  title: "Operationalizing and Automating Data Validation in Data Spaces"
+  authors: "A. Hmimou, P. Jovanovic, S. Nadal, O. Romero, A. Queralt"
+  venue: "Data Science and Engineering"
+  url: https://doi.org/10.1007/s41019-025-00317-7
+  selected: true
+
+- year: 2026
+  type: conference
+  title: "CAPS: Cost-Aware ML Pipeline Selection"
+  authors: "A. Kontaxakis, D. Sacharidis, A. Abelló, S. Nadal, A. Simitsis"
+  venue: "PVLDB 19"
+  url: https://www.vldb.org/pvldb/vol19/p1427-kontaxakis.pdf
+  selected: true
+
+- year: 2026
+  type: preprint
+  title: "DIADA: Automatic Data Composition in Data Lakes"
+  authors: "M. Maynou, A. Martin, S. Nadal, A. Queralt, O. Romero"
+  venue: "arXiv 2610.01646"
+  url: https://doi.org/10.48550/arXiv.2610.01646
+
+- year: 2026
+  type: preprint
+  title: "Discovery-Driven Integration of Disjoint Tables via Text"
+  authors: "Md. A. Rahman, D. Sacharidis, O. Romero, S. Nadal"
+  venue: "arXiv 2609.26658"
+  url: https://doi.org/10.48550/arXiv.2609.26658
+
+- year: 2026
+  type: preprint
+  title: "Text Data Integration"
+  authors: "Md. A. Rahman, D. Sacharidis, O. Romero, S. Nadal"
+  venue: "arXiv 2603.27055"
+  url: https://doi.org/10.48550/arXiv.2603.27055
+
+- year: 2025
+  type: journal
+  title: "Enhancing Data Discovery with Contextual Pre-filtering"
+  authors: "J. Flores, S. Nadal, O. Romero"
+  venue: "Journal of Big Data 12"
+  url: https://doi.org/10.1186/s40537-025-01312-5
+
+- year: 2025
+  type: workshop
+  title: "Supporting Data Discovery Tasks at Scale with FREYJA"
+  authors: "M. Maynou, S. Nadal"
+  venue: "EDBT 2025 (demo)"
+  url: https://doi.org/10.48786/edbt.2025.101
+
+- year: 2025
+  type: workshop
+  title: "Hyppo: Efficient Discovery and Execution of Data Science Pipelines in Collaborative Environments"
+  authors: "A. Kontaxakis, D. Sacharidis, A. Simitsis, A. Abelló, S. Nadal"
+  venue: "EDBT 2025 (demo)"
+  url: https://doi.org/10.48786/edbt.2025.107
+
+- year: 2024
+  type: journal
+  title: "Incremental Schema Integration for Data Wrangling via Knowledge Graphs"
+  authors: "J. Flores, K. Rabbani, S. Nadal, C. Gómez, O. Romero, E. Jamin, S. Dasiopoulou"
+  venue: "Semantic Web Journal 15"
+  url: https://doi.org/10.3233/SW-233347
+  pdf: /files/2023-SWJ.pdf
+
+- year: 2024
+  type: conference
+  title: "Mitigating Data Sparsity in Integrated Data through Text Conceptualization"
+  authors: "Md. A. Rahman, S. Nadal, O. Romero, D. Sacharidis"
+  venue: "ICDE 2024"
+  url: https://doi.org/10.1109/ICDE60146.2024.00269
+  selected: true
+
+- year: 2024
+  type: conference
+  title: "HYPPO: Using Equivalences to Optimize Pipelines in Exploratory Machine Learning"
+  authors: "A. Kontaxakis, D. Sacharidis, A. Simitsis, A. Abelló, S. Nadal"
+  venue: "ICDE 2024"
+  url: https://doi.org/10.1109/ICDE60146.2024.00024
+
+- year: 2024
+  type: workshop
+  title: "There is no Data Science without Data Governance: a Proposal Based on Knowledge Graphs"
+  authors: "B. Bilalli, P. Jovanovic, S. Nadal, A. Queralt, O. Romero"
+  venue: "DOLAP 2024 (panel)"
+  url: https://ceur-ws.org/Vol-3653/panel1.pdf
+
+- year: 2024
+  type: workshop
+  title: "Discovery of Semantic Non-Syntactic Joins"
+  authors: "M. Maynou, S. Nadal"
+  venue: "DOLAP 2024 (short)"
+  url: https://ceur-ws.org/Vol-3653/short3.pdf
+
+- year: 2023
+  type: preprint
+  title: "Measuring and Predicting the Quality of a Join for Data Discovery"
+  authors: "S. Nadal, R. Panadero, J. Flores, O. Romero"
+  venue: "arXiv 2305.19629"
+  url: https://doi.org/10.48550/arXiv.2305.19629
+
+- year: 2023
+  type: journal
+  title: "Graph-driven Federated Data Management"
+  authors: "S. Nadal, A. Abelló, O. Romero, S. Vansummeren, P. Vassiliadis"
+  venue: "IEEE TKDE 35(1)"
+  url: https://doi.org/10.1109/TKDE.2021.3077044
+  pdf: /files/2021-TKDE.pdf
+  selected: true
+
+- year: 2023
+  type: journal
+  title: "Generating Valid Test Data Through Data Cloning"
+  authors: "X. Oriol, E. Teniente, M. Maynou, S. Nadal"
+  venue: "Future Generation Computer Systems"
+  url: https://doi.org/10.1016/j.future.2023.02.020
+
+- year: 2023
+  type: journal
+  title: "Automated Database Design for Document Stores with Multicriteria Optimization"
+  authors: "M. Hewasinghage, S. Nadal, A. Abelló, E. Zimányi"
+  venue: "Knowledge and Information Systems"
+  url: https://doi.org/10.1007/s10115-023-01828-3
+
+- year: 2022
+  type: journal
+  title: "Operationalizing and Automating Data Governance"
+  authors: "S. Nadal, P. Jovanovic, B. Bilalli, O. Romero"
+  venue: "Journal of Big Data 9(1)"
+  url: https://doi.org/10.1186/s40537-022-00673-5
+  pdf: /files/2022-JournalOfBigData.pdf
+
+- year: 2022
+  type: journal
+  title: "Advances and Challenges in Automated Malaria Diagnosis Using Digital Microscopy Imaging with Artificial Intelligence Tools: A Review"
+  authors: "C. Rubio, A. Dantas de Oliveira, S. Nadal, B. Bilalli, F. Zarzuela, M. Espasa, E. Sulleiro, M. Bosch, A. Veiga, A. Abelló, D. López-Codina, T. Pumarola, E. Sayrol, J. Joseph-Munné"
+  venue: "Frontiers in Microbiology 13"
+  url: https://www.frontiersin.org/articles/10.3389/fmicb.2022.1006659/full
+
+- year: 2022
+  type: conference
+  title: "A Data Quality Framework for Graph-Based Virtual Data Integration Systems"
+  authors: "Y. Li, S. Nadal, O. Romero"
+  venue: "ADBIS 2022"
+  url: https://doi.org/10.1007/978-3-031-15740-0_9
+
+- year: 2022
+  type: conference
+  title: "Graph-Driven Federated Data Management (Extended Abstract)"
+  authors: "S. Nadal, A. Abelló, O. Romero, S. Vansummeren, P. Vassiliadis"
+  venue: "ICDE 2022"
+  url: https://doi.org/10.1109/ICDE53745.2022.00130
+
+- year: 2022
+  type: workshop
+  title: "Big DataBase Management System"
+  authors: "A. Abelló, S. Nadal"
+  venue: "DataPlat @ EDBT/ICDT 2022 (keynote)"
+  url: https://ceur-ws.org/Vol-3135/dataplat_keynote1.pdf
+
+- year: 2022
+  type: workshop
+  title: "D3M: Automated Data-Driven Decision Making"
+  authors: "C. Farré, J. Flores, S. Nadal, A. Volkova"
+  venue: "RCIS Workshops 2022"
+  url: https://ceur-ws.org/Vol-3144/RP-paper2.pdf
+
+- year: 2022
+  type: workshop
+  title: "The Knowledge Graph Lifecycle in NTT DATA"
+  authors: "J. Flores, E. Jamin, S. Nadal, O. Romero"
+  venue: "ISWC 2022 (industry track)"
+  url: https://ceur-ws.org/Vol-3254/paper402.pdf
+
+- year: 2021
+  type: journal
+  title: "Quarry: A User-centered Big Data Integration Platform"
+  authors: "P. Jovanovic, S. Nadal, O. Romero, A. Abelló, B. Bilalli"
+  venue: "Information Systems Frontiers 23(1)"
+  url: https://doi.org/10.1007/s10796-020-10001-y
+  pdf: /files/2020-InfSystFrontiers.pdf
+
+- year: 2021
+  type: conference
+  title: "Towards Scalable Data Discovery"
+  authors: "J. Flores, S. Nadal, O. Romero"
+  venue: "EDBT 2021"
+  url: https://doi.org/10.5441/002/edbt.2021.47
+  pdf: /files/2021-EDBT_1.pdf
+
+- year: 2021
+  type: workshop
+  title: "Effective and Scalable Data Discovery with NextiaJD"
+  authors: "J. Flores, S. Nadal, O. Romero"
+  venue: "EDBT 2021 (demo)"
+  url: https://doi.org/10.5441/002/edbt.2021.85
+  pdf: /files/2021-EDBT_2.pdf
+
+- year: 2021
+  type: workshop
+  title: "DocDesign 2.0: Automated Database Design for Document Stores with Multi-criteria Optimization"
+  authors: "M. Hewasinghage, S. Nadal, A. Abelló"
+  venue: "EDBT 2021 (demo)"
+  url: https://doi.org/10.5441/002/edbt.2021.81
+
+- year: 2020
+  type: preprint
+  title: "Scalable Data Discovery Using Profiles"
+  authors: "J. Flores, S. Nadal, O. Romero"
+  venue: "arXiv 2012.00890"
+  url: https://doi.org/10.48550/arXiv.2012.00890
+
+- year: 2020
+  type: conference
+  title: "On the Performance Impact of Using JSON, Beyond Impedance Mismatch"
+  authors: "M. Hewasinghage, S. Nadal, A. Abelló"
+  venue: "ADBIS 2020 (short)"
+  url: https://doi.org/10.1007/978-3-030-54623-6_7
+
+- year: 2019
+  type: journal
+  title: "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems"
+  authors: "S. Nadal, O. Romero, A. Abelló, P. Vassiliadis, S. Vansummeren"
+  venue: "Information Systems 79"
+  url: https://doi.org/10.1016/j.is.2018.01.006
+
+- year: 2019
+  type: chapter
+  title: "Integration-Oriented Ontology"
+  authors: "S. Nadal, A. Abelló"
+  venue: "Encyclopedia of Big Data Technologies"
+  url: https://doi.org/10.1007/978-3-319-63962-8_13-1
+
+- year: 2019
+  type: workshop
+  title: "ODIN: A Dataspace Management System"
+  authors: "S. Nadal, K. Rabbani, O. Romero, S. Tadesse"
+  venue: "ISWC 2019 (demo)"
+  url: https://ceur-ws.org/Vol-2456/paper48.pdf
+
+- year: 2018
+  type: journal
+  title: "Intermediate Results Materialization Selection and Format for Data-Intensive Flows"
+  authors: "R. F. Munir, S. Nadal, O. Romero, A. Abelló, P. Jovanovic, M. Thiele, W. Lehner"
+  venue: "Fundamenta Informaticae 163(2)"
+  url: https://doi.org/10.3233/FI-2018-1734
+
+- year: 2018
+  type: conference
+  title: "A Situational Approach for the Definition and Tailoring of a Data-Driven Software Evolution Method"
+  authors: "X. Franch, J. Ralyté, A. Perini, A. Abelló, D. Ameller, J. Gorroñogoitia, S. Nadal, M. Oriol, N. Seyff, A. Siena, A. Susi"
+  venue: "CAiSE 2018"
+  url: https://doi.org/10.1007/978-3-319-91563-0_37
+
+- year: 2018
+  type: conference
+  title: "FAME: Supporting Continuous Requirements Elicitation by Combining User Feedback and Monitoring"
+  authors: "M. Oriol, M. J. C. Stade, F. Fotrousi, S. Nadal, J. Varga, N. Seyff, A. Abelló, X. Franch, J. Marco, O. Schmidt"
+  venue: "RE 2018"
+  url: https://doi.org/10.1109/RE.2018.00030
+
+- year: 2018
+  type: workshop
+  title: "MDM: Governing Evolution in Big Data Ecosystems"
+  authors: "S. Nadal, A. Abelló, O. Romero, S. Vansummeren, P. Vassiliadis"
+  venue: "EDBT 2018 (demo)"
+  url: https://doi.org/10.5441/002/edbt.2018.84
+
+- year: 2017
+  type: journal
+  title: "A Software Reference Architecture for Semantic-Aware Big Data Systems"
+  authors: "S. Nadal, V. Herrero, O. Romero, A. Abelló, X. Franch, S. Vansummeren, D. Valerio"
+  venue: "Information and Software Technology 90"
+  url: https://doi.org/10.1016/j.infsof.2017.06.001
+
+- year: 2017
+  type: workshop
+  title: "An Integration-Oriented Ontology to Govern Evolution in Big Data Ecosystems"
+  authors: "S. Nadal, O. Romero, A. Abelló, P. Vassiliadis, S. Vansummeren"
+  venue: "DOLAP 2017"
+  url: https://ceur-ws.org/Vol-1810/DOLAP_paper_09.pdf
+
+- year: 2017
+  type: workshop
+  title: "Big Data Management Challenges in SUPERSEDE"
+  authors: "S. Nadal, A. Abelló, O. Romero, J. Varga"
+  venue: "EuroPro 2017"
+  url: https://ceur-ws.org/Vol-1810/EuroPro_paper_06.pdf
+
+- year: 2015
+  type: conference
+  title: "Materializing Baseline Views for Deviation Detection Exploratory OLAP"
+  authors: "P. Furtado, S. Nadal, V. Peralta, M. Djedaini, N. Labroche, P. Marcel"
+  venue: "DaWaK 2015"
+  url: https://doi.org/10.1007/978-3-319-22729-0_19
+
+- year: 2015
+  type: conference
+  title: "An Approach for Alert Raising in Real-Time Data Warehouses"
+  authors: "M. A. López, S. Nadal, M. Djedaini, P. Marcel, V. Peralta, P. Furtado"
+  venue: "EDA 2015"
+  url: http://editions-rnti.fr/?inprocid=1002132
+
+- year: 2015
+  type: workshop
+  title: "Quarry: Digging Up the Gems of Your Data Treasury"
+  authors: "P. Jovanovic, O. Romero, A. Simitsis, A. Abelló, H. Candón, S. Nadal"
+  venue: "EDBT 2015 (demo)"
+  url: https://doi.org/10.5441/002/edbt.2015.55
