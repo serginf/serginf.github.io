@@ -17,7 +17,7 @@ Almost every change is an edit to one file in `_data/`. The pages only lay out w
 | Teaching | `_data/teaching.yml` |
 | Service | `_data/service.yml` |
 | Awards | `_data/awards.yml` |
-| The "join us" page: cases, group areas, questions | `_data/join.yml` |
+| The "join us" page: intro and group areas | `_data/join.yml` |
 
 Each data file starts with a comment that explains its fields.
 
