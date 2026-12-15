@@ -24,12 +24,29 @@ Each data file starts with a comment that explains its fields.
 
 The rest:
 
-- `index.html`, `publications.html`, `join.html`, `theses.html`: the pages.
+- `_includes/pages/`: the body of each page, shared by both languages.
+- `index.html`, `publications.html`, `join.html`, `theses.html` (English) and the same names under `ca/` (Catalan): short stubs that set the address, title and description and include the body.
+- `_data/i18n.yml`: interface text in each language (menu, headings, buttons, dates) and the address of each page in each language.
 - `_layouts/default.html`, `_includes/`: page frame, navigation and small shared pieces.
 - `assets/css/site.css`: all styling. Colours for the light and dark themes are the variables at the top.
 - `assets/js/site.js`: theme switch, email reveal, publication search. The site reads fine without it.
 - `files/`: PDFs to serve from the site (empty now). `images/sergi.jpg`: the photo.
 - `assets/social-card.png`: the image shown when a link to the site is shared (1200×630). Regenerate it if your role changes.
+
+## Two languages
+
+English is the default, at `/`. Catalan is at `/ca/`: `/ca/publicacions/`, `/ca/treballa-amb-nosaltres/`, `/ca/tesis/`. The EN · CA switch in the menu goes to the same page in the other language.
+
+Content is written once, in English, in `_data/`. For the Catalan text, add the same field with `_ca` after its name, next to the English one:
+
+```yaml
+- name: Data discovery
+  name_ca: Descobriment de dades
+```
+
+A field with no `_ca` version shows the English text on the Catalan pages, which is right for paper titles, names and venues. Publications and thesis titles are not translated.
+
+To add a new page in both languages, put its body in `_includes/pages/`, add a stub in each language with the same `ref:` in the front matter, and add its address under `urls:` for each language in `_data/i18n.yml`.
 
 ## Add a paper
 

@@ -1,10 +1,24 @@
 <nav class="nav" aria-label="Site">
   <div class="nav-links">
-    <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>home</a>
-    <a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>publications</a>
-    <a href="{{ '/join/' | relative_url }}"{% if page.url == '/join/' %} aria-current="page"{% endif %}>join us</a>
+    {%- for n in t.nav %}
+    <a href="{{ u[n.ref] | relative_url }}"{% if page.ref == n.ref %} aria-current="page"{% endif %}>{{ n.label }}</a>
+    {%- endfor %}
   </div>
-  <button class="theme js-only" type="button" data-theme-toggle aria-label="Switch theme">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor"></path></svg>
-  </button>
+  <div class="nav-tools">
+    <div class="langs" role="group" aria-label="{{ t.language }}">
+      {%- for l in site.data.i18n %}
+      {%- assign code = l[0] %}
+      {%- assign other = l[1] %}
+      {%- assign target = other.urls[page.ref] | default: other.urls.home %}
+      {%- if code == lang %}
+      <span aria-current="true" title="{{ other.name }}">{{ other.short }}</span>
+      {%- else %}
+      <a href="{{ target | relative_url }}" hreflang="{{ code }}" lang="{{ code }}" title="{{ other.name }}">{{ other.short }}</a>
+      {%- endif %}
+      {%- endfor %}
+    </div>
+    <button class="theme js-only" type="button" data-theme-toggle aria-label="{{ t.js.theme_dark }}">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor"></path></svg>
+    </button>
+  </div>
 </nav>

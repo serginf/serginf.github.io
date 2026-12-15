@@ -3,15 +3,26 @@ name: Aran
 badges:
   - Apache-2.0
   - research preview
+badges_ca:
+  - Apache-2.0
+  - versió de recerca
 tagline: Query data sources that were never designed to fit together.
+tagline_ca: Consulta fonts de dades que mai no es van dissenyar per encaixar.
 description: >-
   An open-source data integration platform from DTAK. It derives a schema for
   each source, proposes joins from profiling evidence and gives you one
   versioned vocabulary to query, served over JDBC, REST, Iceberg and MCP.
+description_ca: >-
+  Una plataforma de codi obert per a la integració de dades, feta a DTAK.
+  Deriva un esquema per a cada font, proposa joins a partir de l'evidència del
+  perfilat i et dona un únic vocabulari versionat per consultar, servit per
+  JDBC, REST, Iceberg i MCP.
 links:
   - name: Website →
+    name_ca: Web →
     url: https://dtak-upc.github.io/aran/
   - name: GitHub
     url: https://github.com/dtak-upc/aran
 # Shown under the figure (the figure itself is _includes/aran-diagram.html).
 caption: Many kinds of source in, one queryable vocabulary out.
+caption_ca: Molts tipus de font a l'entrada, un sol vocabulari consultable a la sortida.

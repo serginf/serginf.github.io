@@ -1,0 +1,60 @@
+{%- comment -%} "Work with us" page, in English and Catalan. {%- endcomment -%}
+{%- include lang.html -%}
+{%- assign j = site.data.join -%}
+{%- assign gk = "group_areas_" | append: lang -%}
+{%- assign areas = j[gk] | default: j.group_areas -%}
+<header class="page-head">
+  <h1>{{ t.join_title }}</h1>
+  <p class="muted" style="font-size: 17px">{% include t.html o=j k="intro" %}</p>
+</header>
+
+<section class="row" aria-labelledby="j-topics">
+  <h2 class="label" id="j-topics">{{ t.topics }}</h2>
+  <div class="stack">
+    {%- for r in site.data.research %}
+    <div class="kv wide">
+      <span class="strong" style="line-height: 1.4">{% include t.html o=r k="short" %}</span>
+      <span class="muted">{% include t.html o=r k="topic" %}</span>
+    </div>
+    {%- endfor %}
+    <div class="kv wide">
+      <span class="strong" style="display: flex; align-items: center; gap: 8px; line-height: 1.4; align-self: start">{% include aran-mark.html size=18 %} {{ t.inside_aran }}</span>
+      <div class="stack" style="gap: 4px">
+        <span class="muted">{{ t.aran_blurb }}</span>
+        <span class="inline-links"><a href="https://dtak-upc.github.io/aran/docs/contributing/">{{ t.aran_guide }}</a><a href="https://dtak-upc.github.io/aran/docs/reference/status">{{ t.aran_status }}</a></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="row" aria-labelledby="j-group">
+  <h2 class="label" id="j-group">{{ t.the_group }}</h2>
+  <div class="stack" style="gap: 12px">
+    <p><a class="acc" href="https://dtak.upc.edu/en">DTAK</a> {{ t.group_text }}</p>
+    <div class="tags">
+      {%- for a in areas %}
+      <span>{{ a }}</span>
+      {%- endfor %}
+    </div>
+    <div class="inline-links">
+      <a href="https://dtak.upc.edu/en/team-grid">{{ t.team }}</a>
+      <a href="https://dtak.upc.edu/en/research/projects">{{ t.projects }}</a>
+      <a href="https://dtak.upc.edu/en/vacancies">{{ t.vacancies }}</a>
+      <a href="{{ u.theses | relative_url }}">{{ t.past_theses }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="row" aria-labelledby="j-write">
+  <h2 class="label" id="j-write">{{ t.before }}</h2>
+  <div class="stack" style="gap: 12px">
+    <p>{{ t.subject_1 }} <span class="mono" style="font-size: 13.5px">{{ t.subject_example }}</span>. {{ t.subject_2 }}</p>
+    <p class="muted">{{ t.we_read }}</p>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px">
+      <button class="pill big js-only" type="button" data-email-toggle data-label-show="{{ t.show_email }}" data-label-hide="{{ t.hide_email }}" aria-expanded="false" aria-controls="contact">{{ t.show_email }}</button>
+      <span class="reveal" id="contact" data-collapsible style="background: none; padding: 0; font-size: 14px">
+        {% include email.html %}
+      </span>
+    </div>
+  </div>
+</section>

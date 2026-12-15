@@ -1,14 +1,22 @@
 <!doctype html>
-<html lang="{{ site.lang | default: 'en' }}">
+{%- include lang.html %}
+<html lang="{{ lang }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{%- assign p = site.data.profile -%}
-{%- capture title -%}{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · {{ p.role }} at UPC{% endif %}{%- endcapture -%}
+{%- assign me = site.data.profile -%}
+{%- capture title -%}{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · {{ t.home_title }}{% endif %}{%- endcapture -%}
 {%- assign description = page.description | default: site.description %}
 <title>{{ title | escape }}</title>
 <meta name="description" content="{{ description | strip_newlines | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
+{%- if page.ref %}
+{%- for l in site.data.i18n %}
+<link rel="alternate" hreflang="{{ l[0] }}" href="{{ l[1].urls[page.ref] | absolute_url }}">
+{%- endfor %}
+<link rel="alternate" hreflang="x-default" href="{{ site.data.i18n.en.urls[page.ref] | absolute_url }}">
+{%- endif %}
+<meta property="og:locale" content="{{ t.locale }}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{{ title | escape }}">
 <meta property="og:description" content="{{ description | strip_newlines | escape }}">
@@ -27,32 +35,34 @@
     var t = localStorage.getItem('theme');
     if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
   } catch (e) {}
+  window.SITE_TEXT = {{ t.js | jsonify }};
 </script>
-{%- if page.url == '/' %}
+{%- if page.ref == 'home' %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": {{ p.name | jsonify }},
-  "jobTitle": {{ p.role | jsonify }},
+  "name": {{ me.name | jsonify }},
+  "jobTitle": {{ me.role | jsonify }},
   "url": {{ '/' | absolute_url | jsonify }},
-  "image": {{ p.photo | absolute_url | jsonify }},
+  "image": {{ me.photo | absolute_url | jsonify }},
   "affiliation": { "@type": "CollegeOrUniversity", "name": "Universitat Politècnica de Catalunya" },
-  "sameAs": [{% for l in p.links %}{{ l.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+  "sameAs": [{% for l in me.links %}{{ l.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
 }
 </script>
 {%- endif %}
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{{ t.skip }}</a>
 <div class="wrap">
   {% include nav.html %}
   <main id="main">
 {{ content }}
   </main>
   <footer class="foot">
-    <span>{{ p.office }}</span>
-    <span>updated {{ site.time | date: "%b %Y" }}{% if page.url == '/' %} · <a href="https://dtak.upc.edu/en/news">group news at dtak.upc.edu →</a>{% endif %}</span>
+    {%- assign month = site.time | date: "%-m" | minus: 1 %}
+    <span>{% include t.html o=me k="office" %}</span>
+    <span>{{ t.updated }} {{ t.months[month] }} {{ site.time | date: "%Y" }}{% if page.ref == 'home' %} · <a href="https://dtak.upc.edu/en/news">{{ t.group_news }}</a>{% endif %}</span>
   </footer>
 </div>
 <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>

@@ -1,20 +1,18 @@
-{%- comment -%} One publication. include.p is an entry of _data/publications.yml. {%- endcomment -%}
-{%- assign p = include.p -%}
-{%- assign labels = "journal:Journal|conference:Conference|workshop:Workshop / demo|preprint:Preprint|chapter:Chapter" | split: "|" -%}
-{%- assign label = p.type -%}
-{%- for l in labels -%}{%- assign kv = l | split: ":" -%}{%- if kv[0] == p.type -%}{%- assign label = kv[1] -%}{%- endif -%}{%- endfor -%}
-<article class="pub" data-type="{{ p.type }}">
-  {% if p.url %}<a class="pub-title" href="{{ p.url }}">{{ p.title | escape }}</a>{% else %}<span class="pub-title">{{ p.title | escape }}</span>{% endif %}
-  <span class="pub-authors">{{ p.authors | escape | replace: "S. Nadal", "<b>S. Nadal</b>" }}</span>
+{%- comment -%} One publication. include.p is an entry of _data/publications.yml; t is the page's interface text. {%- endcomment -%}
+{%- assign pp = include.p -%}
+{%- assign label = t.types[pp.type] | default: pp.type -%}
+<article class="pub" data-type="{{ pp.type }}">
+  {% if pp.url %}<a class="pub-title" href="{{ pp.url }}">{{ pp.title | escape }}</a>{% else %}<span class="pub-title">{{ pp.title | escape }}</span>{% endif %}
+  <span class="pub-authors">{{ pp.authors | escape | replace: "S. Nadal", "<b>S. Nadal</b>" }}</span>
   <span class="pub-meta">
     {%- if include.compact -%}
-      {%- assign y = p.year | append: "" -%}
-      <span class="meta"><span style="color: var(--fg)">{{ p.venue | escape }}</span>{% unless p.venue contains y %} · {{ p.year }}{% endunless %}</span>
+      {%- assign y = pp.year | append: "" -%}
+      <span class="meta"><span style="color: var(--fg)">{{ pp.venue | escape }}</span>{% unless pp.venue contains y %} · {{ pp.year }}{% endunless %}</span>
     {%- else -%}
       <span class="chip">{{ label }}</span>
-      <span>{{ p.venue | escape }}</span>
+      <span>{{ pp.venue | escape }}</span>
     {%- endif -%}
-    {%- if p.url %} <a href="{{ p.url }}">{% if p.type == "preprint" %}arXiv{% elsif p.url contains "doi.org" %}doi{% else %}paper{% endif %}</a>{% endif -%}
-    {%- if p.pdf %} <a href="{{ p.pdf | relative_url }}">pdf</a>{% endif -%}
+    {%- if pp.url %} <a href="{{ pp.url }}">{% if pp.type == "preprint" %}arXiv{% elsif pp.url contains "doi.org" %}doi{% else %}{{ t.paper }}{% endif %}</a>{% endif -%}
+    {%- if pp.pdf %} <a href="{{ pp.pdf | relative_url }}">pdf</a>{% endif -%}
   </span>
 </article>

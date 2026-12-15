@@ -2,19 +2,27 @@
 current:
   - name: Marc Maynou
     topic: data discovery and composition in data lakes (FREYJA, DIADA)
+    topic_ca: descobriment i composició de dades en data lakes (FREYJA, DIADA)
     meta: since 2024 · Google PhD Fellowship 2026
+    meta_ca: des del 2024 · Google PhD Fellowship 2026
   - name: Md Ataur Rahman
     topic: integrating tables through text (LOKI)
+    topic_ca: integració de taules a través del text (LOKI)
     meta: since 2021 · with O. Romero and D. Sacharidis, UPC and ULB
+    meta_ca: des del 2021 · amb O. Romero i D. Sacharidis, UPC i ULB
   - name: Antonios Kontaxakis
     topic: cost-aware ML pipelines (HYPPO, CAPS)
+    topic_ca: pipelines d'ML tenint en compte el cost (HYPPO, CAPS)
     meta: since 2021 · with A. Abelló and D. Sacharidis, UPC and ULB
+    meta_ca: des del 2021 · amb A. Abelló i D. Sacharidis, UPC i ULB
 
 graduated:
   - name: Javier Flores
     year: 2025
     topic: mapping bootstrapping and contextual data discovery
+    topic_ca: arrencada de mapatges i descobriment de dades contextual
     meta: with O. Romero
+    meta_ca: amb O. Romero
     thesis_url: https://www.tdx.cat/handle/10803/695267
     now: BASF, Madrid
 

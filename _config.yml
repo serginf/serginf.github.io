@@ -23,8 +23,15 @@ exclude:
 
 markdown: kramdown
 
+# Every page is in English unless it is under ca/, which holds the Catalan
+# version of each page. Pages that are translations of each other share a "ref".
 defaults:
   - scope:
       path: ""
     values:
       layout: default
+      lang: en
+  - scope:
+      path: "ca"
+    values:
+      lang: ca

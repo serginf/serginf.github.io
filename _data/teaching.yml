@@ -1,8 +1,12 @@
 # Teaching on the home page.
 courses:
   - name: Databases
+    name_ca: Bases de Dades
     where: BSc in Informatics Engineering (FIB) · co-responsible
+    where_ca: Grau en Enginyeria Informàtica (FIB) · coresponsable
   - name: Big Data Management
     where: Erasmus Mundus masters BDMA and DEAI, and Master in Data Science (FIB)
+    where_ca: Màsters Erasmus Mundus BDMA i DEAI, i Màster en Ciència de Dades (FIB)
   - name: Master in Big Data Management and Analytics
     where: UPC School, for professionals
+    where_ca: UPC School, per a professionals

@@ -1,0 +1,259 @@
+# Interface text in each language. Content (bio, projects, research...) is
+# translated next to the English text in the other data files, with the same
+# field name ending in _ca (for example desc and desc_ca).
+
+en:
+  name: English
+  short: EN
+  locale: en_US
+  home_title: Associate Professor at UPC
+  urls:
+    home: /
+    pubs: /publications/
+    join: /join/
+    theses: /theses/
+  diagram:
+    aria: "Sources such as a PostgreSQL database, a CSV file, an S3 bucket and a Singer tap flow into Aran as one graph. The graph is read through queries in OQL and SQL, through tools over JDBC, REST, Iceberg and Python, and by AI agents over read-only MCP."
+    csv: CSV file
+    s3: S3 bucket
+    query: Query
+    tools: Tools
+    agents: AI agents
+    oql: OQL and SQL
+    mcp: MCP, read-only
+    graph: One graph
+  nav:
+    - { ref: home, label: home }
+    - { ref: pubs, label: publications }
+    - { ref: join, label: join us }
+  months: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+  skip: Skip to content
+  language: Language
+  updated: updated
+  group_news: group news at dtak.upc.edu →
+  # site.js
+  js:
+    theme_dark: Switch to dark theme
+    theme_light: Switch to light theme
+    copy: copy
+    copied: copied
+    entry: entry
+    entries: entries
+  # email.html
+  open_mail: open in mail app
+  copy: copy
+
+  # Home
+  portrait: Portrait of
+  contact: contact
+  prospective: Prospective student?
+  read_first: Read this first
+  callout_strong: Open to students and collaborators.
+  callout: Master theses, PhD positions and pilots with Aran.
+  callout_link: How to work with us →
+  featured: featured
+  research: research
+  selected_pubs: selected publications
+  all_pubs: "All %n publications, with search and filters →"
+  software: software and projects
+  group_projects: All group projects are on the
+  group_projects_link: DTAK projects page
+  students: students
+  phd_current: PhD, current
+  phd_graduated: PhD, graduated
+  now_at: now at
+  theses_line: "Plus %m master's and %b bachelor's theses"
+  theses_ongoing: "and %o in progress"
+  all_theses: All theses →
+  open_topics: Open topics and how to apply →
+  teaching: teaching
+  roles: current roles
+  recognition: recognition
+
+  # Publications
+  pubs_title: Publications
+  pubs_intro: "%n entries, newest first. Also on"
+  and: and
+  search_label: search titles, authors or venues
+  filter_label: Filter by type
+  all: All
+  filters:
+    journal: Journals
+    conference: Conferences
+    workshop: Workshops and demos
+    preprint: Preprints
+    chapter: Chapters
+  types:
+    journal: Journal
+    conference: Conference
+    workshop: Workshop / demo
+    preprint: Preprint
+    chapter: Chapter
+  paper: paper
+  pubs_empty: No publications match this search. Clear the search box or pick "All".
+  entry: entry
+  entries: entries
+
+  # Theses
+  theses_title: Theses
+  theses_intro: An archive of the bachelor's and master's theses I have supervised.
+  in_progress: In progress
+  thesis: thesis
+  theses: theses
+  with: with
+  started: started
+  levels:
+    BSc: BSc
+    MSc: MSc
+  programmes: {}
+
+  # Join us
+  join_title: Work with us
+  topics: topics
+  inside_aran: Inside Aran
+  aran_blurb: Aran is open source, tested and documented, so a thesis can end as code that people run. Its status page lists what is still open.
+  aran_guide: Contributor guide →
+  aran_status: Status and limitations
+  the_group: the group
+  group_text: is a research group at UPC. Theses are often co-advised, and you can also join a line led by another member.
+  team: Team →
+  projects: Projects →
+  vacancies: Vacancies →
+  past_theses: Past theses →
+  before: before you write
+  subject_1: Start the subject with what you are looking for, for example
+  subject_example: "[MSc thesis] Join discovery over text columns"
+  subject_2: "Write a few sentences in your own words: they tell us more than a polished template."
+  we_read: We read every message but cannot answer all of them. One reminder after a week is fine.
+  show_email: Show email address
+  hide_email: Hide email address
+
+ca:
+  name: Català
+  short: CA
+  locale: ca_ES
+  home_title: Professor agregat a la UPC
+  urls:
+    home: /ca/
+    pubs: /ca/publicacions/
+    join: /ca/treballa-amb-nosaltres/
+    theses: /ca/tesis/
+  diagram:
+    aria: "Fonts com una base de dades PostgreSQL, un fitxer CSV, un bucket S3 i un tap de Singer entren a Aran com un sol graf. El graf es llegeix amb consultes en OQL i SQL, amb eines per JDBC, REST, Iceberg i Python, i amb agents d'IA per MCP de només lectura."
+    csv: Fitxer CSV
+    s3: Bucket S3
+    query: Consultes
+    tools: Eines
+    agents: Agents d'IA
+    oql: OQL i SQL
+    mcp: MCP, només lectura
+    graph: Un sol graf
+  nav:
+    - { ref: home, label: inici }
+    - { ref: pubs, label: publicacions }
+    - { ref: join, label: uneix-te }
+  months: [gen., febr., març, abr., maig, juny, jul., ag., set., oct., nov., des.]
+  skip: Vés al contingut
+  language: Idioma
+  updated: actualitzat
+  group_news: notícies del grup a dtak.upc.edu →
+  js:
+    theme_dark: Canvia al tema fosc
+    theme_light: Canvia al tema clar
+    copy: copia
+    copied: copiat
+    entry: entrada
+    entries: entrades
+  open_mail: obre al programa de correu
+  copy: copia
+
+  portrait: Retrat de
+  contact: contacte
+  prospective: Vols fer una tesi?
+  read_first: Llegeix això primer
+  callout_strong: Oberts a estudiants i col·laboradors.
+  callout: Tesis de màster, places de doctorat i pilots amb Aran.
+  callout_link: Com treballar amb nosaltres →
+  featured: destacat
+  research: recerca
+  selected_pubs: publicacions destacades
+  all_pubs: "Les %n publicacions, amb cerca i filtres →"
+  software: programari i projectes
+  group_projects: Tots els projectes del grup són a la
+  group_projects_link: pàgina de projectes de DTAK
+  students: estudiants
+  phd_current: Doctorat, en curs
+  phd_graduated: Doctorat, defensat
+  now_at: ara a
+  theses_line: "A més, %m tesis de màster i %b de grau"
+  theses_ongoing: "i %o en curs"
+  all_theses: Totes les tesis →
+  open_topics: Temes oberts i com contactar →
+  teaching: docència
+  roles: càrrecs actuals
+  recognition: reconeixements
+
+  pubs_title: Publicacions
+  pubs_intro: "%n entrades, de la més recent a la més antiga. També a"
+  and: i
+  search_label: cerca per títol, autor o publicació
+  filter_label: Filtra per tipus
+  all: Totes
+  filters:
+    journal: Revistes
+    conference: Congressos
+    workshop: Workshops i demos
+    preprint: Preprints
+    chapter: Capítols
+  types:
+    journal: Revista
+    conference: Congrés
+    workshop: Workshop / demo
+    preprint: Preprint
+    chapter: Capítol
+  paper: article
+  pubs_empty: Cap publicació no coincideix amb la cerca. Buida el quadre de cerca o tria «Totes».
+  entry: entrada
+  entries: entrades
+
+  theses_title: Tesis
+  theses_intro: Un arxiu de les tesis de grau i de màster que he dirigit.
+  in_progress: En curs
+  thesis: tesi
+  theses: tesis
+  with: amb
+  started: iniciada el
+  levels:
+    BSc: Grau
+    MSc: Màster
+  # Programme names as written in _data/theses.yml, and how to show them in Catalan.
+  programmes:
+    "BSc in Artificial Intelligence, UPC": Grau en Intel·ligència Artificial, UPC
+    "BSc in Informatics Engineering, UPC": Grau en Enginyeria Informàtica, UPC
+    "BSc in Data Science and Engineering, UPC": Grau en Ciència i Enginyeria de Dades, UPC
+    "MSc in Data Science, UPC": Màster en Ciència de Dades, UPC
+    "MSc in Data Science, University of Bologna (Erasmus stay)": Màster en Ciència de Dades, Universitat de Bolonya (estada Erasmus)
+    "MSc in Data Science, University of Padova (Erasmus stay)": Màster en Ciència de Dades, Universitat de Pàdua (estada Erasmus)
+    "Master in Innovation and Research in Informatics, UPC": Màster en Innovació i Recerca en Informàtica, UPC
+    "Erasmus Mundus MSc in Big Data Management and Analytics": Màster Erasmus Mundus en Big Data Management and Analytics
+    "Erasmus Mundus MSc in Information Technologies for Business Intelligence": Màster Erasmus Mundus en Information Technologies for Business Intelligence
+
+  join_title: Treballa amb nosaltres
+  topics: temes
+  inside_aran: Dins d'Aran
+  aran_blurb: Aran és de codi obert, té proves i documentació, de manera que una tesi pot acabar sent codi que la gent fa servir. La seva pàgina d'estat diu què queda per fer.
+  aran_guide: Guia per contribuir →
+  aran_status: Estat i limitacions
+  the_group: el grup
+  group_text: és un grup de recerca de la UPC. Sovint les tesis es codirigeixen, i també et pots sumar a una línia que lideri un altre membre.
+  team: Equip →
+  projects: Projectes →
+  vacancies: Ofertes →
+  past_theses: Tesis anteriors →
+  before: abans d'escriure
+  subject_1: Comença l'assumpte amb el que busques, per exemple
+  subject_example: "[TFM] Descobriment de joins sobre columnes de text"
+  subject_2: "Escriu unes quantes frases amb les teves paraules: ens diuen més que una plantilla polida."
+  we_read: Llegim tots els missatges, però no els podem respondre tots. Un recordatori al cap d'una setmana està bé.
+  show_email: Mostra l'adreça de correu
+  hide_email: Amaga l'adreça de correu

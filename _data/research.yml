@@ -1,8 +1,11 @@
 # Research lines on the home page, and the topics on the "join us" page.
 # refs: the links under each line (a paper, a repository or both).
 - name: Data discovery
+  name_ca: Descobriment de dades
   short: Discovery
+  short_ca: Descobriment
   desc: Finding the datasets worth joining among thousands in a data lake, at interactive speed.
+  desc_ca: Trobar, entre milers de conjunts de dades d'un data lake, els que val la pena combinar, a velocitat interactiva.
   refs:
     - label: FREYJA
       url: https://github.com/dtak-upc/FREYJA
@@ -11,9 +14,13 @@
     - label: DIADA
       url: https://github.com/dtak-upc/DIADA
   topic: Finding joinable and related datasets in data lakes.
+  topic_ca: Trobar conjunts de dades combinables i relacionats en data lakes.
 - name: Data integration
+  name_ca: Integració de dades
   short: Integration
+  short_ca: Integració
   desc: Graph-based integration of sources that disagree on format, naming and shape, including text.
+  desc_ca: Integració basada en grafs de fonts que no coincideixen en format, noms ni estructura, text inclòs.
   refs:
     - label: TKDE 2023
       url: https://doi.org/10.1109/TKDE.2021.3077044
@@ -24,21 +31,30 @@
     - label: Aran
       url: https://github.com/dtak-upc/aran
   topic: Graph-based integration, schema alignment, text as a source.
+  topic_ca: Integració basada en grafs, alineament d'esquemes, el text com a font.
 - name: Data governance and validation
+  name_ca: Governança i validació de dades
   short: Governance
+  short_ca: Governança
   desc: Turning governance and validation rules into something a system can run and check.
+  desc_ca: Convertir les regles de governança i de validació en alguna cosa que un sistema pugui executar i comprovar.
   refs:
     - label: Data Sci. Eng. 2026
       url: https://doi.org/10.1007/s41019-025-00317-7
     - label: J. Big Data 2022
       url: https://doi.org/10.1186/s40537-022-00673-5
   topic: Running and checking governance and validation rules.
+  topic_ca: Executar i comprovar regles de governança i de validació.
 - name: Data management for ML
+  name_ca: Gestió de dades per a l'aprenentatge automàtic
   short: Data for ML
+  short_ca: Dades per a ML
   desc: Reusing and selecting machine learning pipelines by cost, across collaborating teams.
+  desc_ca: Reutilitzar i seleccionar pipelines d'aprenentatge automàtic segons el cost, entre equips que col·laboren.
   refs:
     - label: "HYPPO · ICDE 2024"
       url: https://doi.org/10.1109/ICDE60146.2024.00024
     - label: "CAPS · PVLDB 2026"
       url: https://www.vldb.org/pvldb/vol19/p1427-kontaxakis.pdf
   topic: Cost-aware reuse and selection of ML pipelines.
+  topic_ca: Reutilització i selecció de pipelines d'ML tenint en compte el cost.

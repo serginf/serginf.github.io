@@ -2,6 +2,11 @@
 (function () {
   'use strict';
   var root = document.documentElement;
+  // Interface text in the page's language, set by the layout.
+  var T = window.SITE_TEXT || {
+    theme_dark: 'Switch to dark theme', theme_light: 'Switch to light theme',
+    copy: 'copy', copied: 'copied', entry: 'entry', entries: 'entries'
+  };
 
   // ---- Theme: follows the system until the visitor picks one. ----
   var themeBtn = document.querySelector('[data-theme-toggle]');
@@ -13,8 +18,9 @@
   function labelTheme() {
     if (!themeBtn) return;
     var next = currentTheme() === 'dark' ? 'light' : 'dark';
-    themeBtn.setAttribute('aria-label', 'Switch to ' + next + ' theme');
-    themeBtn.title = 'Switch to ' + next + ' theme';
+    var label = next === 'dark' ? T.theme_dark : T.theme_light;
+    themeBtn.setAttribute('aria-label', label);
+    themeBtn.title = label;
   }
   if (themeBtn) {
     labelTheme();
@@ -40,8 +46,8 @@
       copy.hidden = false;
       copy.addEventListener('click', function () {
         navigator.clipboard.writeText(address).then(function () {
-          copy.textContent = 'copied';
-          setTimeout(function () { copy.textContent = 'copy'; }, 1500);
+          copy.textContent = T.copied;
+          setTimeout(function () { copy.textContent = T.copy; }, 1500);
         });
       });
     }
@@ -91,7 +97,7 @@
         var n = y.querySelectorAll('.pub:not([hidden])').length;
         y.hidden = n === 0;
         var c = y.querySelector('[data-year-count]');
-        if (c) c.textContent = n + (n === 1 ? ' entry' : ' entries');
+        if (c) c.textContent = n + ' ' + (n === 1 ? T.entry : T.entries);
       });
       if (empty) empty.hidden = shown !== 0;
     };

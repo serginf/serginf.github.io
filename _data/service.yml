@@ -3,13 +3,21 @@ current:
   - name: Proceedings Chair
     what: VLDB 2027
   - name: Programme committee
+    name_ca: Comitè de programa
     what: VLDB 2027, ICDE 2026 and 2027, EDBT 2026
+    what_ca: VLDB 2027, ICDE 2026 i 2027, EDBT 2026
   - name: Expert evaluator
+    name_ca: Avaluador expert
     what: Spanish State Research Agency (AEI) and Horizon Europe
+    what_ca: Agència Estatal de Recerca (AEI) i Horizon Europe
   - name: Journal reviewer
+    name_ca: Revisor de revistes
     what: Data & Knowledge Engineering, Journal on Data Semantics, Journal of Big Data
 
 # One line under the list.
 earlier: >-
   Earlier: Website Chair of EDBT/ICDT 2025, Proceedings and Website Chair of
   ADBIS 2023, and programme committees of ADBIS, DaWaK, DOLAP and DATAPLAT.
+earlier_ca: >-
+  Abans: Website Chair d'EDBT/ICDT 2025, Proceedings and Website Chair
+  d'ADBIS 2023, i comitès de programa d'ADBIS, DaWaK, DOLAP i DATAPLAT.

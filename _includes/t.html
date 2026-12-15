@@ -1,0 +1,1 @@
+{%- comment -%} Translated field: include.o[include.k + "_" + lang] if present, else include.o[include.k]. {%- endcomment -%}{%- assign _k = include.k | append: "_" | append: lang -%}{%- assign _v = include.o[_k] -%}{%- if _v -%}{{ _v }}{%- else -%}{{ include.o[include.k] }}{%- endif -%}

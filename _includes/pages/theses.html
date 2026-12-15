@@ -1,0 +1,45 @@
+{%- comment -%} Theses page, in English and Catalan. {%- endcomment -%}
+{%- include lang.html -%}
+{%- assign ongoing = site.data.theses | where: "status", "ongoing" -%}
+{%- assign theses = site.data.theses | where_exp: "x", "x.status != 'ongoing'" -%}
+<header class="page-head">
+  <h1>{{ t.theses_title }}</h1>
+  <p class="muted">{{ t.theses_intro }}</p>
+</header>
+
+{%- if ongoing.size > 0 %}
+<section class="row pub-year">
+  <h2 class="year">
+    <span class="year-n" style="font-size: 18px">{{ t.in_progress }}</span>
+    <span class="label" style="padding: 0">{{ ongoing | size }} {% if ongoing.size == 1 %}{{ t.thesis }}{% else %}{{ t.theses }}{% endif %}</span>
+  </h2>
+  <div class="stack gap-m">
+    {%- for th in ongoing %}
+    <article class="pub">
+      <span class="pub-title">{{ th.title }}</span>
+      <span class="pub-authors"><b>{{ th.student }}</b>{% if th.with %} · {{ t.with }} {{ th.with }}{% endif %}</span>
+      <span class="pub-meta"><span class="chip">{{ t.levels[th.level] | default: th.level }}</span><span>{{ t.programmes[th.programme] | default: th.programme }} · {{ t.started }} {{ th.year }}</span></span>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+
+{%- assign years = theses | group_by: "year" | sort: "name" | reverse %}
+{%- for y in years %}
+<section class="row pub-year">
+  <h2 class="year">
+    <span class="year-n">{{ y.name }}</span>
+    <span class="label" style="padding: 0">{{ y.items | size }} {% if y.items.size == 1 %}{{ t.thesis }}{% else %}{{ t.theses }}{% endif %}</span>
+  </h2>
+  <div class="stack gap-m">
+    {%- for th in y.items %}
+    <article class="pub">
+      <span class="pub-title">{{ th.title }}</span>
+      <span class="pub-authors"><b>{{ th.student }}</b>{% if th.with %} · {{ t.with }} {{ th.with }}{% endif %}</span>
+      <span class="pub-meta"><span class="chip">{{ t.levels[th.level] | default: th.level }}</span><span>{{ t.programmes[th.programme] | default: th.programme }}</span></span>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+{%- endfor %}

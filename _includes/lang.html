@@ -1,0 +1,1 @@
+{%- comment -%} Sets lang, t (interface text) and u (page addresses) for the current page. {%- endcomment -%}{%- assign lang = page.lang | default: site.lang -%}{%- assign t = site.data.i18n[lang] -%}{%- assign u = t.urls -%}
