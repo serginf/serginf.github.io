@@ -16,8 +16,7 @@ lead: >-
 bio: >-
   I design methods that do this from lightweight evidence in the data itself,
   and build them into open-source systems that people can run. They come
-  together in <a href="https://dtak-upc.github.io/aran/">Aran</a>, the
-  integration engine I designed at the DTAK group.
+  together in <a href="https://dtak-upc.github.io/aran/">Aran</a>.
 
 # The address is never written whole in the page: it is put together only when
 # a visitor clicks "contact".
