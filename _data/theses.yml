@@ -1,0 +1,148 @@
+# Bachelor's and master's theses supervised, newest first. Shown on /theses/.
+#
+# Fields
+#   year, level (BSc or MSc), student, title, programme   required
+#   with   co-supervisors, if any
+#   status ongoing, for a thesis not defended yet (year = the year it started).
+#          Remove the line, and set the year of the defence, once it is defended.
+
+- year: 2026
+  level: BSc
+  status: ongoing
+  student: Ishak Felfoul Zemouri
+  title: "Rethinking Retrieval for AI Question-Answering over Integrated Data"
+  programme: BSc in Informatics Engineering, UPC
+- year: 2026
+  level: BSc
+  status: ongoing
+  student: Eric Moreno Ruiz
+  title: "Automatic Generation of Query Interfaces over Integrated Data"
+  programme: BSc in Informatics Engineering, UPC
+- year: 2026
+  level: BSc
+  student: Eric Landajo Torregrosa
+  title: "Disseny i desenvolupament de l'arquitectura modular d'un motor d'IA per a NPC"
+  programme: BSc in Informatics Engineering, UPC
+- year: 2026
+  level: BSc
+  student: Marc Esteve Rodríguez
+  title: "Disseny i implementació d'una arquitectura de microserveis amb mecanismes de monitorització i escalat automàtic"
+  programme: BSc in Informatics Engineering, UPC
+- year: 2026
+  level: MSc
+  student: Alexis Andre L Vendrix
+  title: "Lightweight Dataset Search"
+  programme: MSc in Data Science, UPC
+  with: M. Maynou
+- year: 2024
+  level: BSc
+  student: Olivia Puig
+  title: "Sistema predictiu basat en machine learning pel monitoratge i control d'actuadors en cintes transportadores industrials"
+  programme: BSc in Artificial Intelligence, UPC
+- year: 2024
+  level: BSc
+  student: Núria Canals
+  title: "Avaluació i desplegament d'un data space"
+  programme: BSc in Informatics Engineering, UPC
+- year: 2024
+  level: MSc
+  student: Zyad Abduljabbar Moqbel Al-Azazi
+  title: "Intent-based Workflow Generation"
+  programme: Erasmus Mundus MSc in Big Data Management and Analytics
+  with: P. Jovanovic
+- year: 2024
+  level: MSc
+  student: Emmanuel Werr
+  title: "Graph Neural Networks for Biomedical Text Mining"
+  programme: MSc in Data Science, UPC
+  with: A. Queralt
+- year: 2024
+  level: BSc
+  student: Abel Batalla
+  title: "Sistema informàtic Dígits: educació matemàtica"
+  programme: BSc in Informatics Engineering, UPC
+- year: 2023
+  level: MSc
+  student: Marc Maynou
+  title: "Advanced Data Discovery"
+  programme: MSc in Data Science, UPC
+- year: 2023
+  level: MSc
+  student: Víctor Diví
+  title: "Graph-driven Generation and Optimization of Machine Learning Pipelines"
+  programme: Erasmus Mundus MSc in Big Data Management and Analytics
+  with: P. Jovanovic
+- year: 2023
+  level: BSc
+  student: Iván Jimeno
+  title: "Data Lake Management App"
+  programme: BSc in Informatics Engineering, UPC
+- year: 2023
+  level: BSc
+  student: Víctor Asenjo
+  title: "ODIN: Automatic Data Integration for Advanced Data Analytics"
+  programme: BSc in Informatics Engineering, UPC
+  with: C. Gómez
+- year: 2022
+  level: MSc
+  student: Filippo Pistocchi
+  title: "Aggregation in Graph-driven Federated Data Management"
+  programme: MSc in Data Science, University of Bologna (Erasmus stay)
+  with: O. Romero
+- year: 2022
+  level: BSc
+  student: Marc Vernet
+  title: "A Platform to Federate Open Data Portals"
+  programme: BSc in Data Science and Engineering, UPC
+- year: 2022
+  level: MSc
+  student: Arnau Abella
+  title: "Distributed Complex Event Recognition"
+  programme: Master in Innovation and Research in Informatics, UPC
+  with: S. Vansummeren (Hasselt University)
+- year: 2021
+  level: BSc
+  student: Zoé Meini
+  title: "Data Discovery using Graph Neural Networks"
+  programme: BSc in Data Science and Engineering, UPC
+- year: 2021
+  level: BSc
+  student: Eloi Saus
+  title: "GLI: integració amb aplicació pel processament d'imatges mèdiques"
+  programme: BSc in Informatics Engineering, UPC
+  with: B. Bilalli
+- year: 2020
+  level: BSc
+  student: Javier Flores
+  title: "An Integration Data Tool for Joinable Tables Based on Apache Spark"
+  programme: BSc in Informatics Engineering, UPC
+  with: O. Romero
+- year: 2020
+  level: MSc
+  student: Marco Baggio
+  title: "Techniques for Distributed Complex Event Recognition"
+  programme: MSc in Data Science, University of Padova (Erasmus stay)
+- year: 2020
+  level: MSc
+  student: Pablo López
+  title: "A Graph Convolutional Network Approach for the Schema Matching Problem"
+  programme: Erasmus Mundus MSc in Big Data Management and Analytics
+  with: O. Romero
+- year: 2020
+  level: MSc
+  student: Danilo Acosta
+  title: "Benchmarking Graph Database Systems for Metadata Management"
+  programme: Erasmus Mundus MSc in Big Data Management and Analytics
+  with: A. Abelló
+- year: 2020
+  level: BSc
+  student: Marc Catrisse
+  title: "Diseño e implementación de una infraestructura big data en el cloud"
+  programme: BSc in Informatics Engineering, UPC
+  with: A. Gómez (inLab FIB)
+- year: 2017
+  level: MSc
+  student: Anas Al Bassit
+  title: "ECA Rules in a Big Data Context"
+  programme: Erasmus Mundus MSc in Information Technologies for Business Intelligence
+  with: O. Romero
