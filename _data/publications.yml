@@ -4,7 +4,7 @@
 #   year, title, authors, venue   required. Write your own name as "S. Nadal" (shown in bold).
 #   type      journal | conference | workshop | preprint | chapter
 #   url       link to the paper (DOI, arXiv or proceedings page)
-#   pdf       optional, a PDF stored in /files/
+#   pdf       optional, a PDF stored in /files/ (only for versions you may share, never a publisher PDF)
 #   selected  true to also list it on the home page (keep about five)
 #
 # New DBLP entries can be added with: python3 scripts/update_publications.py
@@ -82,7 +82,6 @@
   authors: "J. Flores, K. Rabbani, S. Nadal, C. Gómez, O. Romero, E. Jamin, S. Dasiopoulou"
   venue: "Semantic Web Journal 15"
   url: https://doi.org/10.3233/SW-233347
-  pdf: /files/2023-SWJ.pdf
 
 - year: 2024
   type: conference
@@ -126,7 +125,6 @@
   authors: "S. Nadal, A. Abelló, O. Romero, S. Vansummeren, P. Vassiliadis"
   venue: "IEEE TKDE 35(1)"
   url: https://doi.org/10.1109/TKDE.2021.3077044
-  pdf: /files/2021-TKDE.pdf
   selected: true
 
 - year: 2023
@@ -149,7 +147,6 @@
   authors: "S. Nadal, P. Jovanovic, B. Bilalli, O. Romero"
   venue: "Journal of Big Data 9(1)"
   url: https://doi.org/10.1186/s40537-022-00673-5
-  pdf: /files/2022-JournalOfBigData.pdf
 
 - year: 2022
   type: journal
@@ -199,7 +196,6 @@
   authors: "P. Jovanovic, S. Nadal, O. Romero, A. Abelló, B. Bilalli"
   venue: "Information Systems Frontiers 23(1)"
   url: https://doi.org/10.1007/s10796-020-10001-y
-  pdf: /files/2020-InfSystFrontiers.pdf
 
 - year: 2021
   type: conference
@@ -207,7 +203,6 @@
   authors: "J. Flores, S. Nadal, O. Romero"
   venue: "EDBT 2021"
   url: https://doi.org/10.5441/002/edbt.2021.47
-  pdf: /files/2021-EDBT_1.pdf
 
 - year: 2021
   type: workshop
@@ -215,7 +210,6 @@
   authors: "J. Flores, S. Nadal, O. Romero"
   venue: "EDBT 2021 (demo)"
   url: https://doi.org/10.5441/002/edbt.2021.85
-  pdf: /files/2021-EDBT_2.pdf
 
 - year: 2021
   type: workshop
