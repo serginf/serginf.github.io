@@ -1,36 +1,7 @@
 # The "join us" page.
 intro: >-
   I supervise master and PhD theses, and I collaborate with organisations that
-  have a real data integration problem. Find your case below: it says what I
-  can offer and what to send.
-
-cases:
-  - who: Student at UPC
-    tags: "[MSc thesis] [BSc thesis]"
-    offer: >-
-      I offer thesis topics in the areas below. A good thesis starts from a
-      problem you can explain in two sentences.
-    send: your transcript, the area you prefer and when you could start.
-  - who: Prospective PhD student
-    tags: "[PhD]"
-    offer: >-
-      Positions depend on funding. Open ones are on the
-      <a href="https://dtak.upc.edu/en/vacancies">DTAK vacancies page</a>.
-    send: your CV, transcripts, and one paper of mine with what you would do next.
-  - who: Researcher
-    tags: "[Visit] [Research]"
-    offer: >-
-      Visits to DTAK and joint papers are welcome, above all on data
-      discovery, integration and validation.
-    send: what you work on and where you see the overlap.
-  - who: Company or public body
-    tags: "[Pilot]"
-    offer: >-
-      If your data lives in sources that never fit together, we can try Aran
-      on it, or frame the problem as a thesis. Earlier work of this kind
-      involved the World Health Organization, NTT Data and the Barcelona City
-      Council.
-    send: the sources you have and the question you cannot answer today.
+  have a real data integration problem.
 
 group_areas:
   - Automated data governance
@@ -38,14 +9,3 @@ group_areas:
   - Data quality
   - Knowledge-enhanced AI
   - Scalable data architectures
-
-faq:
-  - q: Can I reserve a thesis topic months in advance?
-    a: Rarely. Topics move with the research, so write when you can commit time to it.
-  - q: How is a PhD funded?
-    a: >-
-      Through a project contract or a personal grant. My students have been
-      funded, among others, by a Marie Skłodowska-Curie joint doctorate and a
-      Google PhD Fellowship.
-  - q: Can you supervise a thesis I am doing at a company?
-    a: Sometimes. Topics close to my research or to an ongoing collaboration come first.

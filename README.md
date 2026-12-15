@@ -27,7 +27,7 @@ The rest:
 - `_layouts/default.html`, `_includes/`: page frame, navigation and small shared pieces.
 - `assets/css/site.css`: all styling. Colours for the light and dark themes are the variables at the top.
 - `assets/js/site.js`: theme switch, email reveal, publication search. The site reads fine without it.
-- `files/`: PDFs served from the site (now only the PhD thesis, which no page links to). `images/sergi.jpg`: the photo.
+- `files/`: PDFs to serve from the site (empty now). `images/sergi.jpg`: the photo.
 
 ## Add a paper
 
