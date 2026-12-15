@@ -5,11 +5,9 @@ description: Bachelor's and master's theses supervised by Sergi Nadal at UPC, by
 ---
 {%- assign ongoing = site.data.theses | where: "status", "ongoing" -%}
 {%- assign theses = site.data.theses | where_exp: "t", "t.status != 'ongoing'" -%}
-{%- assign msc = theses | where: "level", "MSc" | size -%}
-{%- assign bsc = theses | where: "level", "BSc" | size -%}
 <header class="page-head">
   <h1>Theses</h1>
-  <p class="muted">{{ msc }} master's and {{ bsc }} bachelor's theses supervised{% if ongoing.size > 0 %}, and {{ ongoing | size }} in progress{% endif %}, newest first. PhD students are on the <a class="acc" href="{{ '/' | relative_url }}#students">home page</a>; to do a thesis with us, see <a class="acc" href="{{ '/join/' | relative_url }}">work with us</a>.</p>
+  <p class="muted">An archive of the bachelor's and master's theses I have supervised.</p>
 </header>
 
 {%- if ongoing.size > 0 %}
