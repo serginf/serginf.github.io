@@ -137,11 +137,14 @@ redirect_from:
 </section>
 
 <section class="row" id="service" aria-labelledby="h-service">
-  <h2 class="label" id="h-service">service</h2>
+  <h2 class="label" id="h-service">current roles</h2>
   <div class="stack gap-s">
-    {%- for s in site.data.service %}
+    {%- for s in site.data.service.current %}
     <span><b class="strong">{{ s.name }}</b> <span class="muted">· {{ s.what | escape }}</span></span>
     {%- endfor %}
+    {%- if site.data.service.earlier %}
+    <span class="muted small" style="padding-top: 4px">{{ site.data.service.earlier }}</span>
+    {%- endif %}
   </div>
 </section>
 

@@ -15,7 +15,7 @@ Almost every change is an edit to one file in `_data/`. The pages only lay out w
 | Software and funded projects | `_data/projects.yml` |
 | PhD students, current and graduated | `_data/students.yml` |
 | Teaching | `_data/teaching.yml` |
-| Service | `_data/service.yml` |
+| Current roles (service) | `_data/service.yml` |
 | Awards | `_data/awards.yml` |
 | The "join us" page: intro and group areas | `_data/join.yml` |
 
@@ -28,6 +28,7 @@ The rest:
 - `assets/css/site.css`: all styling. Colours for the light and dark themes are the variables at the top.
 - `assets/js/site.js`: theme switch, email reveal, publication search. The site reads fine without it.
 - `files/`: PDFs to serve from the site (empty now). `images/sergi.jpg`: the photo.
+- `assets/social-card.png`: the image shown when a link to the site is shared (1200×630). Regenerate it if your role changes.
 
 ## Add a paper
 
