@@ -120,9 +120,11 @@ redirect_from:
       <span><b class="strong">{{ s.name }}</b> <span class="muted">· {{ s.year }} · {% if s.thesis_url %}<a class="acc" href="{{ s.thesis_url }}">{{ s.topic }}</a>{% else %}{{ s.topic }}{% endif %}{% if s.meta %} · {{ s.meta }}{% endif %}{% if s.now %} · now at {{ s.now }}{% endif %}</span></span>
       {%- endfor %}
     </div>
-    {%- assign msc = site.data.theses | where: "level", "MSc" | size %}
-    {%- assign bsc = site.data.theses | where: "level", "BSc" | size %}
-    <span class="muted small">Plus {{ msc }} master's and {{ bsc }} bachelor's theses. <a class="acc" href="{{ '/theses/' | relative_url }}">All theses →</a> <a class="acc" href="{{ '/join/' | relative_url }}">Open topics and how to apply →</a></span>
+    {%- assign done = site.data.theses | where_exp: "t", "t.status != 'ongoing'" %}
+    {%- assign ongoing = site.data.theses | where: "status", "ongoing" | size %}
+    {%- assign msc = done | where: "level", "MSc" | size %}
+    {%- assign bsc = done | where: "level", "BSc" | size %}
+    <span class="muted small">Plus {{ msc }} master's and {{ bsc }} bachelor's theses{% if ongoing > 0 %}, and {{ ongoing }} in progress{% endif %}. <a class="acc" href="{{ '/theses/' | relative_url }}">All theses →</a> <a class="acc" href="{{ '/join/' | relative_url }}">Open topics and how to apply →</a></span>
   </div>
 </section>
 

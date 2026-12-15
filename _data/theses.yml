@@ -4,7 +4,36 @@
 #   year, level (BSc or MSc), student, title, programme   required
 #   with   co-supervisors, if any
 #   url    optional, link to the thesis (for example on UPCommons)
+#   status ongoing, for a thesis not defended yet (year = the year it started).
+#          Remove the line, and set the year of the defence, once it is defended.
 
+- year: 2026
+  level: BSc
+  status: ongoing
+  student: Ishak Felfoul Zemouri
+  title: "Rethinking Retrieval for AI Question-Answering over Integrated Data"
+  programme: FIB, UPC
+- year: 2026
+  level: BSc
+  status: ongoing
+  student: Eric Moreno Ruiz
+  title: "Automatic Generation of Query Interfaces over Integrated Data"
+  programme: FIB, UPC
+- year: 2026
+  level: BSc
+  student: Eric Landajo Torregrosa
+  title: "Disseny i desenvolupament de l'arquitectura modular d'un motor d'IA per a NPC"
+  programme: FIB, UPC
+- year: 2026
+  level: BSc
+  student: Marc Esteve Rodríguez
+  title: "Disseny i implementació d'una arquitectura de microserveis amb mecanismes de monitorització i escalat automàtic"
+  programme: FIB, UPC
+- year: 2026
+  level: MSc
+  student: Alexis Andre L Vendrix
+  title: "Lightweight Dataset Search"
+  programme: FIB, UPC
 - year: 2024
   level: BSc
   student: Olivia Puig
